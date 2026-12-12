@@ -7,128 +7,196 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="der die das">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1216" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11141a" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
-<title>Der Die Das</title>
+<title>der die das</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
-/* VOICE: brisk, friendly drill coach; one thing at a time.
-   IDEA: a German street sign / colour-coded vocab card, the noun on a plate.
-   PICTURE: the card itself, large, flooding with its gender colour on answer.
-   COLOUR and TYPE: der blue, die red, das green on white or deep night; Barlow Condensed (DIN-like) + Barlow.
-   LAYOUT: one column, card on top, three big thumb buttons at the bottom. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1216);--ink:light-dark(#14171c,#eef1f5);--mut:light-dark(#5d6672,#9aa4b1);--line:light-dark(#e3e6ea,#262c34);--card:light-dark(#f4f5f7,#181d23);
---der:#1f57d6;--die:#d42a3c;--das:#11905a}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Classic article colours, playful build: chunky rounded type, buttons with depth, colour floods on answer. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f8fb,#11141a);--ink:light-dark(#1e2430,#eef1f6);--mut:light-dark(#7d8697,#99a3b4);--line:light-dark(#e4e7ee,#2a303b);--card:light-dark(#ffffff,#1a1f28);--soft:light-dark(#eef0f5,#222833);
+--der:#2b6cff;--derd:#1a4fd0;--die:#f0384f;--died:#c41f36;--das:#1fb36b;--dasd:#13874f}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
-.wrap{max-width:560px;margin:0 auto;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));min-height:100dvh;display:flex;flex-direction:column;gap:14px}
-header{display:flex;align-items:center;justify-content:space-between;gap:8px}
-h1{font:700 28px/1.05 "Barlow Condensed",sans-serif;margin:0;letter-spacing:.01em}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+.wrap{max-width:540px;margin:0 auto;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));min-height:100dvh;display:flex;flex-direction:column;gap:12px}
+header{display:flex;align-items:center;gap:8px}
+h1{font:900 26px/1 Nunito,sans-serif;margin:0;letter-spacing:-.02em;margin-right:auto}
 h1 b:nth-child(1){color:var(--der)}h1 b:nth-child(2){color:var(--die)}h1 b:nth-child(3){color:var(--das)}
-nav{display:flex;gap:4px;background:var(--card);border-radius:12px;padding:4px}
-nav button{border:0;background:none;color:var(--mut);font:600 14px Barlow,sans-serif;padding:8px 12px;border-radius:9px;min-height:36px;cursor:pointer}
-nav button[aria-current=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 3px #0002}
-.bar{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mut)}
-.meter{flex:1;height:8px;border-radius:8px;background:var(--line);overflow:hidden}.meter i{display:block;height:100%;background:var(--ink);width:0;transition:width .3s}
-.card{position:relative;flex:1;min-height:300px;border-radius:22px;background:var(--card);border:2px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 20px;transition:background .25s,border-color .25s,color .25s;cursor:default}
-.card .tag{position:absolute;top:14px;left:16px;font-size:13px;color:var(--mut)}
-.card .art{font:700 clamp(34px,9vw,48px)/1 "Barlow Condensed",sans-serif;height:48px;opacity:0;transition:opacity .2s}
-.card .word{font:700 clamp(46px,14vw,76px)/1.02 "Barlow Condensed",sans-serif;overflow-wrap:anywhere}
-.card .en{font-size:17px;color:var(--mut);margin-top:6px}
-.card .hint{margin-top:18px;font-size:16px;max-width:34ch;min-height:48px}
-.card .tapnext{position:absolute;bottom:12px;font-size:13px;opacity:.85}
-.card.der,.card.die,.card.das{color:#fff;cursor:pointer}.card.der .en,.card.die .en,.card.das .en,.card.der .tag,.card.die .tag,.card.das .tag{color:#ffffffcc}
-.card.der{--c:var(--der)}.card.die{--c:var(--die)}.card.das{--c:var(--das)}
-.card.der{background:var(--der);border-color:var(--der)}.card.die{background:var(--die);border-color:var(--die)}.card.das{background:var(--das);border-color:var(--das)}
-.card.shown .art{opacity:1}
-.verdict{display:flex;align-items:center;gap:10px;font:700 30px/1 "Barlow Condensed",sans-serif;margin-bottom:10px}
-.verdict .mk{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;font:700 32px/1 Barlow,sans-serif}
-.verdict.ok .mk{background:#fff;color:var(--c)}
-.verdict.no .mk{background:#14171c;color:#fff;border:3px solid #fff}
-.card.no{box-shadow:inset 0 0 0 8px #14171c}
-.was{font-size:20px;font-weight:600;margin-bottom:4px}.was s{opacity:.75;text-decoration-thickness:3px}
+.chip,.icon-btn{background:var(--card);border:2px solid var(--line);border-bottom-width:4px;border-radius:14px;color:var(--ink)}
+.chip{display:flex;align-items:center;gap:5px;padding:5px 11px;font:900 16px Nunito}
+.chip svg{width:16px;height:16px}
+.icon-btn{width:44px;height:44px;display:grid;place-items:center;cursor:pointer;padding:0}
+.icon-btn svg{width:22px;height:22px}
+.icon-btn:active{transform:translateY(2px);border-bottom-width:2px}
+nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--soft);border-radius:16px;padding:4px}
+nav button{border:0;background:none;color:var(--mut);font:800 14px Nunito;padding:8px 2px;border-radius:12px;min-height:40px;cursor:pointer}
+nav button[aria-current=true]{background:var(--card);color:var(--ink);box-shadow:0 2px 0 var(--line)}
+.bar{display:flex;align-items:center;gap:10px;font:800 14px Nunito;color:var(--mut)}
+.meter{flex:1;height:14px;border-radius:10px;background:var(--line);overflow:hidden;position:relative}
+.meter i{display:block;height:100%;border-radius:10px;background:var(--ink);width:0;transition:width .35s cubic-bezier(.3,1.4,.5,1);position:relative}
+#prog{background:linear-gradient(90deg,var(--der),var(--die) 55%,var(--das));background-size:340px 100%}
+#prog:after{content:"";position:absolute;left:6px;right:6px;top:3px;height:3px;border-radius:3px;background:#ffffff70}
+.card{position:relative;flex:1;min-height:290px;border-radius:30px;background:var(--card);border:2px solid var(--line);border-bottom-width:7px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:34px 18px 36px;transition:background .2s,border-color .2s,color .2s;overflow:hidden}
+.card .tag{position:absolute;top:14px;left:16px;font:800 13px Nunito;color:var(--mut);background:var(--soft);border-radius:10px;padding:3px 10px}
+.card .art{font:900 clamp(32px,9vw,42px)/1 Nunito;height:0;opacity:0;overflow:hidden}
+.card.shown .art{height:auto;opacity:1;margin-bottom:2px}
+.card .word{font:900 clamp(40px,13vw,66px)/1.02 Nunito;letter-spacing:-.03em;overflow-wrap:anywhere}
+.card .en{font:800 18px Nunito;color:var(--mut);margin-top:8px}
+.card .hint{margin-top:16px;font:800 15px Nunito;max-width:32ch;border-radius:14px;padding:8px 14px;background:#ffffff26}
+.card .hint:empty{display:none}
+.card .tapnext{position:absolute;bottom:12px;font:700 13px Nunito;opacity:.85}
+.card.der,.card.die,.card.das{color:#fff;cursor:pointer}
+.card.der{--c:var(--der);background:var(--der);border-color:var(--derd)}.card.die{--c:var(--die);background:var(--die);border-color:var(--died)}.card.das{--c:var(--das);background:var(--das);border-color:var(--dasd)}
+.card.der .en,.card.die .en,.card.das .en{color:#ffffffd0}.card.der .tag,.card.die .tag,.card.das .tag{color:#ffffffd0;background:#ffffff26}
+.verdict{display:flex;flex-direction:column;align-items:center;gap:4px;margin-bottom:10px}
+.verdict .mk{display:grid;place-items:center;width:70px;height:70px;border-radius:50%;box-shadow:0 6px 0 #0002;font:900 34px/1 Nunito}
+.verdict .mk svg{width:38px;height:38px}
+.verdict.ok .mk{background:#fff;color:var(--c);transform:rotate(-8deg);animation:pop .45s cubic-bezier(.3,1.5,.5,1)}
+.verdict.no .mk{background:#1e2430;color:#fff;transform:rotate(6deg)}
+.verdict.unsure .mk{background:#ffffff33;color:#fff}
+.verdict #vt{font:900 15px Nunito;opacity:.9}
+@keyframes pop{0%{transform:scale(.3) rotate(-30deg)}60%{transform:scale(1.15) rotate(-4deg)}100%{transform:scale(1) rotate(-8deg)}}
+.was{font:800 16px Nunito;background:#0003;border-radius:12px;padding:4px 12px;margin-bottom:8px}.was s{text-decoration-thickness:3px}
 @keyframes shake{0%,100%{transform:none}20%{transform:translateX(-12px)}40%{transform:translateX(10px)}60%{transform:translateX(-7px)}80%{transform:translateX(4px)}}
 .card.shake{animation:shake .4s}
-.btns button.picked{opacity:1;outline:4px solid var(--ink);outline-offset:3px;text-decoration:line-through;text-decoration-thickness:3px}
-.btns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.btns button{border:0;border-radius:16px;min-height:72px;color:#fff;font:700 30px "Barlow Condensed",sans-serif;cursor:pointer;transition:transform .08s,opacity .2s}
-.btns button:active{transform:scale(.96)}
-.btns .der{background:var(--der)}.btns .die{background:var(--die)}.btns .das{background:var(--das)}
+.conf{position:absolute;inset:0;pointer-events:none;z-index:0}
+.card>.verdict,.card>.was,.card>.art,.card>.word,.card>.en,.card>.hint{position:relative;z-index:1}
+.conf i{position:absolute;width:9px;height:15px;border-radius:3px;background:#ffd23f;opacity:0;animation:fall 1s ease-out forwards}
+.conf i:nth-child(3n){background:#fff;width:9px;height:9px;border-radius:50%}
+@keyframes fall{0%{opacity:1;transform:translate(0,0) rotate(0)}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r))}}
+.btns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end;min-height:72px}
+.btns button{border:0;border-bottom:6px solid;border-radius:20px;height:72px;color:#fff;font:900 28px Nunito;cursor:pointer;transition:opacity .2s}
+.btns button:active{transform:translateY(4px);border-bottom-width:2px;height:68px}
+.btns .der{background:var(--der);border-color:var(--derd)}.btns .die{background:var(--die);border-color:var(--died)}.btns .das{background:var(--das);border-color:var(--dasd)}
 .btns button:disabled{opacity:.25}
-button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;font-size:14px;color:var(--mut)}
-.ghost{border:2px solid var(--line);background:none;color:var(--ink);font:600 15px Barlow,sans-serif;border-radius:12px;padding:10px 16px;min-height:44px;cursor:pointer}
-.solid{border:0;background:var(--ink);color:var(--bg);font:600 16px Barlow,sans-serif;border-radius:12px;padding:12px 20px;min-height:48px;cursor:pointer}
+.btns button.picked{opacity:1;outline:4px solid var(--ink);outline-offset:3px;text-decoration:line-through;text-decoration-thickness:3px}
+.unsure-btn{border:2px dashed var(--line);background:none;color:var(--mut);font:800 15px Nunito;border-radius:16px;min-height:46px;cursor:pointer;width:100%}
+.unsure-btn:disabled{opacity:.3}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--der);outline-offset:2px}
+.row{display:flex;gap:10px;align-items:center;justify-content:center}
+.ghost{background:var(--card);border:2px solid var(--line);border-bottom-width:4px;color:var(--ink);font:800 15px Nunito;border-radius:14px;padding:9px 16px;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.ghost:active{transform:translateY(2px);border-bottom-width:2px}
+.ghost svg{width:18px;height:18px}
+.solid{border:0;border-bottom:5px solid var(--derd);background:var(--der);color:#fff;font:900 17px Nunito;border-radius:16px;padding:12px 22px;min-height:52px;cursor:pointer}
+.solid:active{transform:translateY(3px);border-bottom-width:2px}
 .done{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;padding:30px 10px}
-.done h2{font:700 40px/1.05 "Barlow Condensed",sans-serif;margin:0}
+.done h2{font:900 38px/1.05 Nunito;margin:0;letter-spacing:-.02em}
 .done p{margin:0;color:var(--mut);max-width:36ch}
-h2.sec{font:700 30px/1.05 "Barlow Condensed",sans-serif;margin:6px 0 0}
+.big-streak{font:900 64px/1 Nunito;display:flex;align-items:center;gap:4px}
+h2.sec{font:900 30px/1.05 Nunito;margin:6px 0 0;letter-spacing:-.02em}
+h3.sub{font:900 19px Nunito;margin:18px 0 8px}
 .rules{display:grid;gap:10px}
-.rule{border-radius:14px;padding:14px 16px;border-left:8px solid;background:var(--card)}
-.rule.der{border-color:var(--der)}.rule.die{border-color:var(--die)}.rule.das{border-color:var(--das)}.rule.all{border-color:var(--mut)}
-.rule h3{margin:0 0 2px;font:700 21px/1.15 "Barlow Condensed",sans-serif}
+.rule{border-radius:18px;padding:14px 16px;background:var(--card);border:2px solid var(--line);border-bottom-width:4px;border-left:8px solid}
+.rule.der{border-left-color:var(--der)}.rule.die{border-left-color:var(--die)}.rule.das{border-left-color:var(--das)}.rule.all{border-left-color:var(--mut)}
+.rule h3{margin:0 0 2px;font:900 18px/1.2 Nunito}
 .rule p{margin:0;font-size:15px}.rule small{display:block;color:var(--mut);font-size:14px;margin-top:4px}
-.intro{font-size:16px;margin:0}
-.boxes{display:grid;gap:8px}
+.callout{background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:22px;padding:16px;display:grid;gap:10px}
+.callout p{margin:0}
+.boxes,.days{display:grid;gap:8px}
 .box{display:grid;grid-template-columns:7.5em minmax(0,1fr) 2.5em;gap:10px;align-items:center;font-size:15px}
-.box .meter{height:14px}.box span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.box .meter i{background:var(--der)}.box span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.day{display:grid;grid-template-columns:4.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:14px}
+.day .meter i{background:var(--das)}.day span:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--mut)}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.stat{background:var(--card);border-radius:14px;padding:12px}.stat b{display:block;font:700 34px/1 "Barlow Condensed",sans-serif}.stat span{font-size:13px;color:var(--mut)}
-.set{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
-.set select{font:16px Barlow,sans-serif;padding:8px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
-.note{font-size:13px;color:var(--mut)}
+.stat{background:var(--card);border:2px solid var(--line);border-bottom-width:4px;border-radius:18px;padding:12px}.stat b{display:block;font:900 30px/1 Nunito}.stat span{font-size:13px;color:var(--mut)}
+.set{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-top:2px solid var(--line)}
+select,input[type=text]{font:700 16px Nunito;padding:8px 12px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);min-height:46px}
+form{display:grid;gap:10px}
+form label{font-size:14px;color:var(--mut);display:grid;gap:4px}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pick button{border:2px solid var(--line);border-bottom-width:5px;background:var(--card);color:var(--ink);font:900 22px Nunito;border-radius:16px;min-height:52px;cursor:pointer}
+.pick button[aria-pressed=true].der{background:var(--der);border-color:var(--derd);color:#fff}
+.pick button[aria-pressed=true].die{background:var(--die);border-color:var(--died);color:#fff}
+.pick button[aria-pressed=true].das{background:var(--das);border-color:var(--dasd);color:#fff}
+.suggest{font-size:14px;color:var(--mut);min-height:21px;margin:0}
+.mine{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.mine li{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:6px 6px 6px 14px}
+.mine b.der{color:var(--der)}.mine b.die{color:var(--die)}.mine b.das{color:var(--das)}
+.note{font-size:13px;color:var(--mut);font-weight:700}
+.toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:14px;font:800 14px Nunito;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
 [hidden]{display:none!important}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-height:700px){.card{min-height:230px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
+
 </head>
 <body>
 <div class="wrap">
   <header>
     <h1><b>der</b> <b>die</b> <b>das</b></h1>
-    <nav aria-label="Views">
-      <button data-v="drill" aria-current="true">Drill</button>
-      <button data-v="rules">Rules</button>
-      <button data-v="stats">Progress</button>
-    </nav>
+    <span class="chip" id="streak" title="Days in a row" hidden></span>
+    <button class="icon-btn" id="mute" aria-pressed="true" aria-label="Sound on" title="Sound on or off"></button>
   </header>
+  <nav aria-label="Views">
+    <button data-v="drill" aria-current="true">Drill</button>
+    <button data-v="rules">Rules</button>
+    <button data-v="mine">My words</button>
+    <button data-v="stats">Progress</button>
+  </nav>
 
-  <section id="drill" style="display:flex;flex-direction:column;gap:14px;flex:1">
-    <div class="bar"><span id="left">Loading…</span><div class="meter"><i id="prog"></i></div><span id="sync"></span></div>
+  <section id="drill" style="display:flex;flex-direction:column;gap:12px;flex:1">
+    <div class="bar"><span id="left">Loading</span><div class="meter"><i id="prog"></i></div><button class="ghost" id="quit" hidden>End test</button></div>
     <div class="card" id="card" aria-live="polite">
+      <div class="conf" id="conf"></div>
       <span class="tag" id="tag"></span>
       <div class="verdict" id="verdict" hidden><span class="mk" id="mk"></span><span id="vt"></span></div>
       <div class="was" id="was" hidden></div>
       <div class="art" id="art">&nbsp;</div>
-      <div class="word" id="word">…</div>
+      <div class="word" id="word"></div>
       <div class="en" id="en"></div>
       <div class="hint" id="hint"></div>
-      <div class="tapnext" id="tapnext" hidden>Tap card or press Enter for next</div>
+      <div class="tapnext" id="tapnext" hidden>Tap the card for the next word</div>
     </div>
     <div class="btns" id="btns">
       <button class="der" data-a="der">der</button>
       <button class="die" data-a="die">die</button>
       <button class="das" data-a="das">das</button>
     </div>
-    <div class="row"><span id="say"><button class="ghost" id="speak">Hear it</button></span><span>Keys: 1 der, 2 die, 3 das</span></div>
-    <p class="note" style="margin:0">No sound? Check your phone is not on silent.</p>
+    <button class="unsure-btn" id="unsure">Not sure, show me</button>
+    <div class="row"><button class="ghost" id="speak" aria-label="Hear it"></button></div>
   </section>
 
   <section id="fin" class="done" hidden>
-    <h2>Fertig für heute</h2>
+    <div class="big-streak" id="finStreak" hidden></div>
+    <h2 id="finH">Fertig für heute</h2>
     <p id="finTxt"></p>
-    <button class="solid" id="more">Drill 10 more</button>
-    <p class="note">Coming back tomorrow does more for memory than grinding on today.</p>
+    <button class="solid" id="more">Another round</button>
+    <p class="note" id="finNote">Coming back tomorrow does more for memory than grinding on today.</p>
   </section>
 
   <section id="rules" hidden>
     <h2 class="sec">Rules that do the heavy lifting</h2>
-    <p class="intro">Most German genders follow the ending. Learn these first, then only the leftovers need memorising. When a word fits a rule, the card shows it after you answer.</p>
-    <div class="rules" id="ruleList" style="margin-top:12px"></div>
+    <div class="callout" style="margin-top:12px">
+      <p><b>Test yourself on words you've never seen.</b> 15 new nouns that follow the rules below. If you know the rules, you can work out the article.</p>
+      <button class="solid" id="startTest">Start rule test</button>
+      <p class="note" id="bestTest"></p>
+    </div>
+    <div class="rules" id="ruleList" style="margin-top:14px"></div>
+  </section>
+
+  <section id="mine" hidden>
+    <h2 class="sec">My words</h2>
+    <p style="margin:6px 0 12px">Add the nouns you meet at work and around Berlin. They go to the front of the queue for new words.</p>
+    <form id="addForm" autocomplete="off">
+      <label>German noun<input type="text" id="fNoun" autocapitalize="words" spellcheck="false" placeholder="e.g. Besprechung" required></label>
+      <p class="suggest" id="fSuggest"></p>
+      <div class="pick" id="fPick" role="group" aria-label="Article">
+        <button type="button" class="der" data-a="der" aria-pressed="false">der</button>
+        <button type="button" class="die" data-a="die" aria-pressed="false">die</button>
+        <button type="button" class="das" data-a="das" aria-pressed="false">das</button>
+      </div>
+      <label>English<input type="text" id="fEn" placeholder="e.g. meeting"></label>
+      <button class="solid" type="submit">Add word</button>
+      <p class="note" id="fMsg" style="margin:0"></p>
+    </form>
+    <h3 class="sub" id="mineH">Your words</h3>
+    <ul class="mine" id="mineList"></ul>
+    <p class="note">Your words use the phone's own voice, so how they sound depends on your phone.</p>
   </section>
 
   <section id="stats" hidden>
@@ -136,25 +204,26 @@ h2.sec{font:700 30px/1.05 "Barlow Condensed",sans-serif;margin:6px 0 0}
     <div class="stats" style="margin-top:12px">
       <div class="stat"><b id="sSeen">0</b><span>words started</span></div>
       <div class="stat"><b id="sSolid">0</b><span>solid (box 4+)</span></div>
-      <div class="stat"><b id="sDue">0</b><span>due today</span></div>
+      <div class="stat"><b id="sDue">0</b><span>due now</span></div>
     </div>
-    <h3 style="font:700 21px 'Barlow Condensed',sans-serif;margin:18px 0 8px">Leitner boxes</h3>
+    <h3 class="sub">Right first time, last 14 days</h3>
+    <div class="days" id="days"></div>
+    <h3 class="sub">Leitner boxes</h3>
     <div class="boxes" id="boxes"></div>
-    <p class="note">Right answer: the word moves up a box and comes back later (1, 3, 7, 14, 30, then 90 days). Wrong answer: back to box 1 and it reappears in a few cards.</p>
-    <div class="set"><label for="newPer">New words per day</label><select id="newPer"><option>5</option><option>10</option><option>15</option><option selected>20</option><option>30</option></select></div>
-    <div class="set"><label for="auto">Speak the answer automatically</label><select id="auto"><option value="1">On</option><option value="0">Off</option></select></div>
-    <div class="set"><span>Sound check: plays "der Tisch"</span><button class="ghost" id="test">Test sound</button></div>
-    <p class="note" id="diag" style="margin:0 0 8px"></p>
+    <p class="note">Right answer: the word moves up a box and comes back later (1, 3, 7, 14, 30, then 90 days). Wrong or "not sure": back to box 1 and it reappears in a few cards.</p>
+    <div class="set"><label for="cap">Cards per session</label><select id="cap"><option>20</option><option>30</option><option>40</option><option>50</option></select></div>
+    <div class="set"><label for="newPer">New words per day, at most</label><select id="newPer"><option>5</option><option>8</option><option>12</option><option>20</option></select></div>
     <div class="set"><span>Start over</span><button class="ghost" id="reset">Reset progress</button></div>
-    <div id="confirm" class="set" hidden><span>This wipes every box. Sure?</span><span><button class="ghost" id="no">Keep</button> <button class="solid" id="yes">Wipe</button></span></div>
-    <p class="note" id="where"></p>
+    <div id="confirm" class="set" hidden><span>This wipes every box. Your own words stay. Sure?</span><span><button class="ghost" id="no">Keep</button> <button class="solid" id="yes">Wipe</button></span></div>
+    <p class="note">Progress is saved on this phone. Reviews come first in each session; new words fill whatever space is left.</p>
   </section>
 </div>
+<div class="toast" id="toast" role="status"></div>
 
 <script>
 {
-// word, article, English, rule hint (optional)
-const W=`Mann|der|man|Male people: der
+const parse=t=>t.trim().split('\n').map(l=>{const[w,a,e,h]=l.split('|');return{w,a,e,h,au:1}});
+const BASE=parse(`Mann|der|man|Male people: der
 Frau|die|woman|Female people: die
 Kind|das|child|Learn by heart: neutral for any child
 Tag|der|day|Learn by heart
@@ -353,13 +422,62 @@ Person|die|person|-on: usually die
 Miete|die|rent|Ending -e: usually die
 Pause|die|break|Ending -e: usually die
 Licht|das|light|Learn by heart
-Lied|das|song|Learn by heart`.split('\n').map(l=>{const[w,a,e,h]=l.split('|');return{w,a,e,h}});
-
+Lied|das|song|Learn by heart`);
+const TEST=parse(`Hoffnung|die|hope|-ung: always die
+Heizung|die|heating|-ung: always die
+Zeichnung|die|drawing|-ung: always die
+Ordnung|die|order, tidiness|-ung: always die
+Schönheit|die|beauty|-heit: always die
+Dunkelheit|die|darkness|-heit: always die
+Einsamkeit|die|loneliness|-keit: always die
+Sauberkeit|die|cleanliness|-keit: always die
+Wissenschaft|die|science|-schaft: always die
+Nachbarschaft|die|neighbourhood|-schaft: always die
+Religion|die|religion|-ion: always die
+Diskussion|die|discussion|-ion: always die
+Tradition|die|tradition|-ion: always die
+Realität|die|reality|-tät: always die
+Kreativität|die|creativity|-tät: always die
+Bäckerei|die|bakery|-ei: always die
+Metzgerei|die|butcher's shop|-ei: always die
+Technik|die|technology|-ik: die
+Mathematik|die|maths|-ik: die
+Häuschen|das|little house|-chen: always das
+Kätzchen|das|kitten|-chen: always das
+Tischlein|das|little table|-lein: always das
+Rauchen|das|smoking|Verb used as a noun: always das (rauchen)
+Schreiben|das|writing|Verb used as a noun: always das (schreiben)
+Laufen|das|running|Verb used as a noun: always das (laufen)
+Studium|das|degree, studies|-um: das
+Gymnasium|das|grammar school|-um: das
+Visum|das|visa|-um: das
+Experiment|das|experiment|-ment: usually das
+Parlament|das|parliament|-ment: usually das
+Argument|das|argument|-ment: usually das
+Kino|das|cinema|Ending -o: usually das
+Radio|das|radio|Ending -o: usually das
+Video|das|video|Ending -o: usually das
+Dienstag|der|Tuesday|Days of the week: der
+Mittwoch|der|Wednesday|Days of the week: der
+Oktober|der|October|Months: der
+August|der|August|Months: der
+Feigling|der|coward|-ling: der
+Schmetterling|der|butterfly|-ling: der
+Liebling|der|darling, favourite|-ling: der
+Optimismus|der|optimism|-ismus: der
+Tourismus|der|tourism|-ismus: der
+Schlafzimmer|das|bedroom|Compound: last part decides (das Zimmer)
+Hausschlüssel|der|house key|Compound: last part decides (der Schlüssel)
+Haustür|die|front door|Compound: last part decides (die Tür)
+Kinderbuch|das|children's book|Compound: last part decides (das Buch)
+Apfelsaft|der|apple juice|Compound: last part decides (der Saft)
+Bushaltestelle|die|bus stop|Compound: last part decides (die Stelle)`);
 const RULES=[
  ['die','-ung, -heit, -keit, -schaft','die Zeitung, die Freiheit, die Möglichkeit, die Freundschaft','Close to 100%. The single most useful rule.'],
  ['die','-ion, -tät, -ei, -ik','die Information, die Universität, die Polizei, die Musik','Near-total for -ion, -tät and -ei.'],
  ['die','Ending -e','die Straße, die Schule, die Frage','About 9 in 10. Exceptions to know: der Name, der Käse, der Gedanke, das Ende, das Auge, das Interesse, and male people (der Kollege, der Kunde).'],
  ['die','Female people','die Frau, die Mutter, die Tochter','Biological gender wins for people, except words ending -chen.'],
+ ['die','Every plural','die Tische, die Kinder, die Häuser','100%. Whatever the singular, the plural takes die. One less thing to learn.'],
  ['das','-chen and -lein','das Mädchen, das Brötchen','100%. A diminutive is always das, even a girl.'],
  ['das','Verbs used as nouns','das Essen, das Leben, das Treffen','100%. Any infinitive with a capital letter is das.'],
  ['das','-um, -ment, -o','das Museum, das Dokument, das Auto, das Büro','Strong tendency. Exception: der Moment.'],
@@ -370,136 +488,213 @@ const RULES=[
  ['all','Compounds: the last word decides','der Bahnhof (der Hof), das Fahrrad (das Rad), das Wochenende (das Ende)','Always. Learn the short words well and the long ones come free.'],
  ['all','Learn noun and article as one word','Say "der Tisch", never just "Tisch"','Colour helps: picture der words blue, die words red, das words green.']
 ];
-document.getElementById('ruleList').innerHTML=RULES.map(r=>`<div class="rule ${r[0]}"><h3>${r[0]==='all'?'':r[0]+': '}${r[1]}</h3><p>${r[2]}</p><small>${r[3]}</small></div>`).join('');
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('ruleList').innerHTML=RULES.map(r=>`<div class="rule ${r[0]}"><h3>${r[0]==='all'?'':r[0]+': '}${r[1]}</h3><p>${r[2]}</p><small>${r[3]}</small></div>`).join('');
 
-const IV=[0,1,3,7,14,30,90], KEY='ddd-v1', $=id=>document.getElementById(id);
-const today=()=>{const d=new Date();return d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate()};
-const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate()};
-const fresh=()=>({c:{},day:0,nt:0,newPer:20,auto:1,u:0,v:2});
-const mig=o=>{if(!o.v){if(o.newPer===10)o.newPer=20;o.v=2}return o};
-let S=fresh();
-try{const l=JSON.parse(localStorage.getItem(KEY));if(l&&l.c)S=Object.assign(fresh(),mig(l))}catch(e){}
-
-let db=null,ref=null,saving=false,again=false,tts=null;
-function save(){S.u=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}push()}
-async function push(){if(!ref)return;if(saving){again=true;return}saving=true;
- try{await ref.set(JSON.parse(JSON.stringify(S)));$('sync').textContent='Saved'}catch(e){$('sync').textContent='Saved on this device'}
- saving=false;if(again){again=false;push()}}
-
-let Q=[],cur=null,answered=false,done=0,total=0,right=0;
-function build(extra){
- const t=today();if(S.day!==t){S.day=t;S.nt=0}
- const due=W.filter(x=>S.c[x.w]&&S.c[x.w].d<=t);
- const nw=W.filter(x=>!S.c[x.w]).slice(0,extra?10:Math.max(0,S.newPer-S.nt));
- let q=shuffle(due);
- if(extra&&!nw.length)q=shuffle(W.filter(x=>S.c[x.w])).slice(0,10);
- // interleave new words among reviews
- nw.forEach((x,i)=>q.splice(Math.min(q.length,i*3+1),0,x));
- Q=q;done=0;right=0;total=Q.length;
+// Rule-based guess for a noun the app has not seen.
+const DAYS=/^(montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag|januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember|frühling|sommer|herbst|winter)$/i;
+function suggest(n){
+ n=n.trim();if(n.length<2)return null;const l=n.toLowerCase();
+ if(DAYS.test(l))return{a:'der',h:'Days, months and seasons: der'};
+ if(/(chen|lein)$/.test(l))return{a:'das',h:'-chen and -lein: always das'};
+ if(/(ung|heit|keit|schaft)$/.test(l))return{a:'die',h:'-'+l.match(/(ung|heit|keit|schaft)$/)[1]+': always die'};
+ if(/(ion|tät|ei)$/.test(l))return{a:'die',h:'-'+l.match(/(ion|tät|ei)$/)[1]+': always die'};
+ if(/ik$/.test(l))return{a:'die',h:'-ik: die'};
+ if(/(ismus|ling)$/.test(l))return{a:'der',h:'-'+l.match(/(ismus|ling)$/)[1]+': der'};
+ if(/(um|ment)$/.test(l))return{a:'das',h:'-'+l.match(/(um|ment)$/)[1]+': usually das'};
+ if(/^ge/.test(l)&&!/e$/.test(l))return{a:'das',h:'Ge- words: often das'};
+ if(/e$/.test(l))return{a:'die',h:'Ending -e: usually die'};
+ for(const x of BASE.concat(S.my||[])){const k=x.w.toLowerCase();if(l.length>k.length+2&&l.endsWith(k))return{a:x.a,h:'Compound: last part decides ('+x.a+' '+x.w+')'}}
+ return null;
 }
+
+const IV=[0,1,3,7,14,30,90],KEY='ddd-v1';
+const dnum=d=>d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate();
+const today=()=>dnum(new Date());
+const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return dnum(d)};
+const fresh=()=>({c:{},day:0,nt:0,newPer:8,cap:30,sound:1,u:0,v:3,log:{},my:[],best:0});
+let S=fresh();
+try{const l=JSON.parse(localStorage.getItem(KEY));if(l&&l.c){if((l.v||0)<3){l.newPer=8;l.cap=30;l.v=3}S=Object.assign(fresh(),l)}}catch(e){}
+function save(){S.u=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Could not save on this phone')}}
+const all=()=>S.my.map(x=>Object.assign({mine:1},x,{h:x.h||'Your word'})).concat(BASE);
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2200)}
+
+// ---------- Sound: recorded clips first, phone voice as backup ----------
+const player=new Audio();player.preload='auto';
+const slug=s=>s.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/ /g,'-').replace(/[^a-z-]/g,'');
+const SS=window.speechSynthesis;let deVoice=null;
+function pickVoice(){try{const v=SS.getVoices();deVoice=v.find(x=>/^de[-_]DE/i.test(x.lang))||v.find(x=>/^de/i.test(x.lang))||null}catch(e){}}
+if(SS){pickVoice();try{SS.addEventListener('voiceschanged',pickVoice)}catch(e){}}
+function phoneSay(t){if(!SS)return;try{if(SS.speaking||SS.pending)SS.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';if(deVoice)u.voice=deVoice;u.rate=.85;SS.speak(u)}catch(e){}}
+function play(x){
+ if(!x)return;const t=x.a+' '+x.w;
+ if(!x.au){phoneSay(t);return}
+ try{player.pause();player.src='audio/'+slug(t)+'.mp3';player.currentTime=0;const p=player.play();if(p&&p.catch)p.catch(()=>phoneSay(t))}catch(e){phoneSay(t)}
+}
+const ICON_ON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
+const ICON_OFF='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l5 6M22 9l-5 6"/></svg>';
+function drawMute(){const b=$('mute');b.innerHTML=S.sound?ICON_ON:ICON_OFF;b.setAttribute('aria-pressed',S.sound?'true':'false');b.setAttribute('aria-label',S.sound?'Sound on':'Sound off')}
+$('mute').addEventListener('click',()=>{S.sound=S.sound?0:1;save();drawMute();toast(S.sound?'Sound on':'Sound off');if(S.sound&&answered&&cur)play(cur)});
+drawMute();
+
+const CHECK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>';
+const CROSS='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+const FLAME='<svg viewBox="0 0 24 24"><path fill="#ff8a1f" d="M12 2c1 3.5 5 5.5 5 10.5A5 5 0 0 1 7 12.5c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5 1-9z"/><path fill="#ffd23f" d="M12 12c.6 1.6 2.5 2.4 2.5 4.5a2.5 2.5 0 0 1-5 0c0-1.6 1.6-2.4 2.5-4.5z"/></svg>';
+$('speak').innerHTML=ICON_ON.replace('<path d="M19 6a8.5 8.5 0 0 1 0 12"/>','')+'Hear it';
+function confetti(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const c=$('conf');let h='';
+ for(let i=0;i<14;i++){const a=Math.random()*Math.PI*2,d=90+Math.random()*90;h+=`<i style="left:50%;top:38%;--x:${Math.cos(a)*d|0}px;--y:${Math.sin(a)*d+40|0}px;--r:${Math.random()*360|0}deg;animation-delay:${Math.random()*80|0}ms"></i>`}
+ c.innerHTML=h;setTimeout(()=>{c.innerHTML=''},1100)}
+function streak(){let n=0;const d=new Date();if(!S.log[dnum(d)])d.setDate(d.getDate()-1);while(S.log[dnum(d)]){n++;d.setDate(d.getDate()-1)}return n}
+function drawStreak(){const n=streak(),e=$('streak');e.hidden=!n;e.innerHTML=FLAME+'<span></span>';e.querySelector('span').textContent=n;e.title=n+' day'+(n===1?'':'s')+' in a row'}
+drawStreak();
+
+// ---------- Session ----------
+let mode='srs',Q=[],cur=null,answered=false,done=0,total=0,right=0,firsts=0,retry=new Set(),testScore=0;
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function build(extra){
+ mode='srs';const t=today();if(S.day!==t){S.day=t;S.nt=0}
+ const W=all();
+ const due=W.filter(x=>S.c[x.w]&&S.c[x.w].d<=t).sort((a,b)=>S.c[a.w].d-S.c[b.w].d);
+ let reviews=shuffle(due.slice(0,S.cap));
+ const room=Math.max(0,S.cap-reviews.length);
+ const allowNew=extra?Math.min(room,10):Math.min(room,Math.max(0,S.newPer-S.nt));
+ const fresh=W.filter(x=>!S.c[x.w]).slice(0,allowNew);
+ if(extra&&!reviews.length&&!fresh.length)reviews=shuffle(W.filter(x=>S.c[x.w])).slice(0,10);
+ const q=reviews;fresh.forEach((x,i)=>q.splice(Math.min(q.length,i*3+1),0,x));
+ Q=q;done=0;right=0;firsts=0;total=Q.length;retry=new Set();
+}
+function buildTest(){mode='test';Q=shuffle(TEST).slice(0,15);done=0;right=0;total=Q.length;testScore=0;retry=new Set()}
 
 function show(){
  answered=false;
  if(!Q.length){finish();return}
- $('drill').hidden=false;$('fin').hidden=true;
+ $('drill').hidden=false;$('fin').hidden=true;$('quit').hidden=mode!=='test';
  cur=Q[0];const c=S.c[cur.w];
- const card=$('card');card.className='card';
- $('tag').textContent=c?'Review, box '+c.b:'New word';
+ $('card').className='card';$('conf').innerHTML='';
+ $('tag').textContent=mode==='test'?'Rule test, '+(done+1)+' of '+total:retry.has(cur.w)?'Once more':c?'Review, box '+c.b:cur.mine?'New, your word':'New word';
  $('verdict').hidden=true;$('was').hidden=true;$('art').textContent=' ';
- $('word').textContent=cur.w;$('en').textContent=cur.e;$('hint').textContent='';$('tapnext').hidden=true;
+ $('word').textContent=cur.w;$('en').textContent=cur.e||'';$('hint').textContent='';$('tapnext').hidden=true;
  document.querySelectorAll('#btns button').forEach(b=>{b.disabled=false;b.classList.remove('picked')});
- $('left').textContent=Q.length+' to go';
+ $('unsure').disabled=false;
+ $('left').textContent=mode==='test'?'Score '+testScore:Q.length+' to go';
  $('prog').style.width=(total?done/total*100:0)+'%';
 }
+function logFirst(ok){const k=today();const d=S.log[k]||[0,0];d[1]++;if(ok)d[0]++;S.log[k]=d;
+ const keys=Object.keys(S.log).sort();while(keys.length>60)delete S.log[keys.shift()]}
 function answer(a){
  if(answered||!cur)return;answered=true;
- const ok=a===cur.a,t=today();let c=S.c[cur.w];
- if(!c){c=S.c[cur.w]={b:0,d:t};S.nt++}
+ const unsure=a==='?',ok=a===cur.a,t=today();
  Q.shift();
- if(ok&&!c.miss){c.b=Math.min(6,c.b+1);c.d=addDays(IV[c.b]);right++;done++}
- else if(ok){delete c.miss;c.b=1;c.d=addDays(1);done++}
- else{c.b=1;c.miss=1;c.d=t;Q.splice(Math.min(Q.length,3),0,cur);total++}
- save();
- const card=$('card');card.className='card shown '+cur.a+(ok?'':' no');
- const v=$('verdict');v.hidden=false;v.className='verdict '+(ok?'ok':'no');
- $('mk').textContent=ok?'\u2713':'\u2717';$('vt').textContent=ok?'Richtig':'Falsch';
- if(!ok){$('was').hidden=false;$('was').innerHTML='You said <s></s>';$('was').querySelector('s').textContent=a+' '+cur.w;
+ if(mode==='test'){if(ok)testScore++;done++}
+ else{
+  let c=S.c[cur.w];if(!c){c=S.c[cur.w]={b:0,d:t};S.nt++}
+  const first=!retry.has(cur.w);if(first){logFirst(ok);drawStreak()}
+  if(ok&&first){c.b=Math.min(6,c.b+1);c.d=addDays(IV[c.b]);right++;done++}
+  else if(ok){c.b=1;c.d=addDays(1);done++}
+  else{c.b=1;c.d=t;retry.add(cur.w);Q.splice(Math.min(Q.length,3),0,cur);total++}
+  save();
+ }
+ const card=$('card');card.className='card shown '+cur.a+(ok||unsure?'':' no');
+ const v=$('verdict');v.hidden=false;v.className='verdict '+(ok?'ok':unsure?'unsure':'no');
+ $('mk').innerHTML=ok?CHECK:unsure?'?':CROSS;if(ok)confetti();$('vt').textContent=ok?'Richtig':unsure?'Here it is':'Falsch';
+ if(!ok&&!unsure){$('was').hidden=false;$('was').innerHTML='You said <s></s>';$('was').querySelector('s').textContent=a+' '+cur.w;
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches){void card.offsetWidth;card.classList.add('shake')}
   if(navigator.vibrate)try{navigator.vibrate(120)}catch(e){}}
  $('art').textContent=cur.a;$('hint').textContent=cur.h||'';$('tapnext').hidden=false;
- document.querySelectorAll('#btns button').forEach(b=>{b.disabled=b.dataset.a!==cur.a&&b.dataset.a!==a;b.classList.toggle('picked',!ok&&b.dataset.a===a)});
- if(S.auto)say();
-}
-const SS=window.speechSynthesis;let deVoice=null,nVoices=0,lastSound='Not tried yet';
-function pickVoice(){try{const v=SS.getVoices();nVoices=v.filter(x=>/^de/i.test(x.lang)).length;deVoice=v.find(x=>/^de[-_]DE/i.test(x.lang)&&/enhanced|premium|anna|helena/i.test(x.name))||v.find(x=>/^de[-_]DE/i.test(x.lang))||v.find(x=>/^de/i.test(x.lang))||null}catch(e){}}
-if(SS){pickVoice();try{SS.addEventListener('voiceschanged',pickVoice)}catch(e){}}
-function claudeSay(t){
- if(!tts){lastSound='No voice available. Check a German voice is installed in Settings';return}
- tts.speak(t,{language:'de'}).then(()=>{lastSound='Played with Claude voice'}).catch(e=>{lastSound='Claude voice failed: '+((e&&e.code)||'unknown')});
-}
-// Phone voice first: it must start inside the tap, or iOS blocks it.
-function say(){if(!cur)return;const t=cur.a+' '+cur.w;
- if(!SS){claudeSay(t);return}
- let started=false;
- try{
-  if(SS.speaking||SS.pending)SS.cancel();
-  const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';if(deVoice)u.voice=deVoice;u.rate=0.9;u.volume=1;
-  u.onstart=()=>{started=true;lastSound='Played with phone voice'+(deVoice?' ('+deVoice.name+')':'')};
-  u.onerror=e=>{if(!started){started=true;lastSound='Phone voice error: '+(e.error||'unknown')+'. Trying Claude voice';claudeSay(t)}};
-  SS.speak(u);if(SS.paused)SS.resume();
-  setTimeout(()=>{if(!started){started=true;lastSound='Phone voice did not start. Trying Claude voice';claudeSay(t)}},1500);
- }catch(e){lastSound='Phone voice blocked';claudeSay(t)}
-}
-function soundCheck(){
- const lines=['Phone voice: '+(SS?'available, '+nVoices+' German voice'+(nVoices===1?'':'s')+(deVoice?', using '+deVoice.name:''):'not available'),'Claude voice: '+(tts?'available':'not available')];
- $('diag').textContent=lines.join(' · ')+' · Last try: '+lastSound;
+ document.querySelectorAll('#btns button').forEach(b=>{b.disabled=b.dataset.a!==cur.a&&b.dataset.a!==a;b.classList.toggle('picked',!ok&&!unsure&&b.dataset.a===a)});
+ $('unsure').disabled=true;
+ $('left').textContent=mode==='test'?'Score '+testScore:Q.length+' to go';
+ if(S.sound)play(cur);
 }
 function finish(){
  $('drill').hidden=true;$('fin').hidden=false;
- const t=today(),next=W.filter(x=>S.c[x.w]&&S.c[x.w].d===addDays(1)).length;
- $('finTxt').textContent=total?`${right} of ${done} right first time today. ${next} word${next===1?'':'s'} due tomorrow.`:`Nothing due right now. ${next} word${next===1?'':'s'} due tomorrow.`;
- $('more').textContent=W.some(x=>!S.c[x.w])?'Learn 10 more new words':'Drill 10 random words';
+ if(mode==='test'){
+  if(testScore>(S.best||0)){S.best=testScore;save()}
+  $('finH').textContent=testScore+' out of '+total;
+  $('finTxt').textContent=testScore>=13?'You can work out articles for words you have never seen. That is the rules doing their job.':testScore>=9?'Good. Check the rules for the ones you missed, they come up again and again.':'Read through the rules once more, then try again. A few of them cover most nouns.';
+  $('more').textContent='Back to drill';$('finNote').hidden=true;$('finStreak').hidden=true;return;
+ }
+ const W=all(),t=today(),next=W.filter(x=>S.c[x.w]&&S.c[x.w].d===addDays(1)).length,dueNow=W.filter(x=>S.c[x.w]&&S.c[x.w].d<=t).length;
+ $('finH').textContent='Fertig für heute';$('finNote').hidden=false;drawStreak();
+ const sk=streak();$('finStreak').hidden=!sk;$('finStreak').innerHTML=sk?FLAME.replace('<svg','<svg width="56" height="56"')+' '+sk:'';
+ $('finNote').textContent=!sk?'Coming back tomorrow does more for memory than grinding on today.':sk===1?'Day one. Come back tomorrow to start a streak.':sk+' days in a row. Keep it going tomorrow.';
+ $('finTxt').textContent=(firstsToday()?`${firstsToday()} right first time today. `:'Nothing due right now. ')+(dueNow?`${dueNow} more review${dueNow===1?'':'s'} waiting.`:`${next} word${next===1?'':'s'} due tomorrow.`);
+ $('more').textContent=dueNow?'Another round':W.some(x=>!S.c[x.w])?'Learn 10 more new words':'Drill 10 random words';
 }
+function firstsToday(){const d=S.log[today()];return d?d[0]+' of '+d[1]:0}
 function next(){if(answered)show()}
 
 document.querySelectorAll('#btns button').forEach(b=>b.addEventListener('click',()=>answered?next():answer(b.dataset.a)));
+$('unsure').addEventListener('click',()=>answer('?'));
 $('card').addEventListener('click',next);
-$('speak').addEventListener('click',say);
-$('test').addEventListener('click',()=>{const k=cur;cur={a:'der',w:'Tisch'};say();cur=k;$('diag').textContent='Testing…';setTimeout(soundCheck,2000)});
-$('more').addEventListener('click',()=>{build(true);show()});
-document.addEventListener('keydown',e=>{if($('drill').hidden||$('drill').parentElement.hidden)return;
+$('speak').addEventListener('click',()=>{if(cur)play(answered?cur:null)||(!answered&&toast('Answer first, then hear it'))});
+$('more').addEventListener('click',()=>{if(mode==='test'){build();show();return}build(true);show()});
+$('quit').addEventListener('click',()=>{build();show()});
+document.addEventListener('keydown',e=>{if($('drill').hidden||e.target.tagName==='INPUT')return;
  if(['1','2','3'].includes(e.key)){answered?next():answer(['der','die','das'][e.key-1])}
+ else if(e.key==='4'&&!answered)answer('?');
  else if(e.key==='Enter'||e.key===' '){if(answered){e.preventDefault();next()}}});
 
+// ---------- Rule test ----------
+$('startTest').addEventListener('click',()=>{buildTest();go('drill',true)});
+
+// ---------- My words ----------
+let pickA=null,userPicked=false;
+function setPick(a){pickA=a;document.querySelectorAll('#fPick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===a?'true':'false'))}
+$('fNoun').addEventListener('input',()=>{const s=suggest($('fNoun').value);
+ $('fSuggest').textContent=s?'Rule says '+s.a+': '+s.h:$('fNoun').value.trim().length>1?'No rule fits. Pick the article yourself.':'';
+ if(!userPicked)setPick(s?s.a:null)});
+document.querySelectorAll('#fPick button').forEach(b=>b.addEventListener('click',()=>{userPicked=true;setPick(b.dataset.a)}));
+$('addForm').addEventListener('submit',e=>{e.preventDefault();
+ let w=$('fNoun').value.trim().replace(/\s+/g,' ');if(!w)return;w=w[0].toUpperCase()+w.slice(1);
+ if(!pickA){$('fMsg').textContent='Pick der, die or das first.';return}
+ if(all().some(x=>x.w.toLowerCase()===w.toLowerCase())){$('fMsg').textContent=w+' is already in your deck.';return}
+ const s=suggest(w);const h=s&&s.a===pickA?s.h:s?'Exception: the rule says '+s.a+', but it is '+pickA:'Your word';
+ S.my.unshift({w,a:pickA,e:$('fEn').value.trim(),h});save();
+ $('fMsg').textContent='Added '+pickA+' '+w+'. It will come up as a new word.';
+ $('fNoun').value='';$('fEn').value='';$('fSuggest').textContent='';userPicked=false;setPick(null);drawMine();$('fNoun').focus();
+});
+function drawMine(){
+ $('mineH').textContent=S.my.length?'Your words ('+S.my.length+')':'Your words';
+ $('mineList').innerHTML=S.my.length?S.my.map((x,i)=>`<li><span><b class="${esc(x.a)}">${esc(x.a)}</b> ${esc(x.w)}${x.e?' <span class="note">'+esc(x.e)+'</span>':''}</span><button class="ghost" data-i="${i}" aria-label="Remove ${esc(x.w)}">Remove</button></li>`).join(''):'<li><span class="note">None yet. Add the first word you met today.</span></li>';
+}
+$('mineList').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const x=S.my[+b.dataset.i];if(!x)return;S.my.splice(+b.dataset.i,1);delete S.c[x.w];save();drawMine();toast('Removed '+x.w)});
+
+// ---------- Progress ----------
 function stats(){
- const t=today(),seen=W.filter(x=>S.c[x.w]);
+ const W=all(),t=today(),seen=W.filter(x=>S.c[x.w]);
  $('sSeen').textContent=seen.length+'/'+W.length;
  $('sSolid').textContent=seen.filter(x=>S.c[x.w].b>=4).length;
  $('sDue').textContent=seen.filter(x=>S.c[x.w].d<=t).length;
  const n=[0,0,0,0,0,0,0];seen.forEach(x=>n[S.c[x.w].b]++);n[0]=W.length-seen.length;
  const lab=['Not started','Box 1, daily','Box 2, 3 days','Box 3, a week','Box 4, 2 weeks','Box 5, a month','Box 6, 3 months'];
  $('boxes').innerHTML=n.map((v,i)=>`<div class="box"><span>${lab[i]}</span><div class="meter"><i style="width:${v/W.length*100}%"></i></div><span>${v}</span></div>`).join('');
- $('newPer').value=String(S.newPer);$('auto').value=String(S.auto);
- $('where').textContent='Progress is saved on this device.';
+ const rows=[];for(let i=13;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const k=dnum(d),v=S.log[k];
+  if(!v)continue;const pct=Math.round(v[0]/v[1]*100);
+  rows.push(`<div class="day"><span>${i===0?'Today':d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric'})}</span><div class="meter"><i style="width:${pct}%"></i></div><span>${pct}% of ${v[1]}</span></div>`)}
+ $('days').innerHTML=rows.length?rows.join(''):'<p class="note" style="margin:0">Finish a session and your first day shows up here.</p>';
+ $('cap').value=String(S.cap);$('newPer').value=String(S.newPer);
 }
+$('cap').addEventListener('change',e=>{S.cap=+e.target.value;save()});
 $('newPer').addEventListener('change',e=>{S.newPer=+e.target.value;save()});
-$('auto').addEventListener('change',e=>{S.auto=+e.target.value;save()});
 $('reset').addEventListener('click',()=>{$('confirm').hidden=false});
 $('no').addEventListener('click',()=>{$('confirm').hidden=true});
-$('yes').addEventListener('click',()=>{const k=S.newPer,a=S.auto;S=fresh();S.newPer=k;S.auto=a;save();$('confirm').hidden=true;build();stats()});
+$('yes').addEventListener('click',()=>{S=Object.assign(fresh(),{newPer:S.newPer,cap:S.cap,sound:S.sound,my:S.my,best:S.best});save();$('confirm').hidden=true;build();stats();toast('Progress wiped')});
 
+// ---------- Views ----------
 let view='drill';
-document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{
- view=b.dataset.v;document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-current',x===b));
- const inDrill=view==='drill';
- $('rules').hidden=view!=='rules';$('stats').hidden=view!=='stats';
- if(inDrill){if(!Q.length&&!answered)build();show()}else{$('drill').hidden=true;$('fin').hidden=true}
- if(view==='stats'){stats();soundCheck()}
-}));
+function go(v,keepQueue){
+ view=v;document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-current',x.dataset.v===v?'true':'false'));
+ ['rules','mine','stats'].forEach(id=>$(id).hidden=id!==v);
+ if(v==='drill'){if(!keepQueue&&mode==='srs'&&!Q.length&&!answered)build();show()}else{$('drill').hidden=true;$('fin').hidden=true}
+ if(v==='stats')stats();if(v==='mine')drawMine();
+ if(v==='rules')$('bestTest').textContent=S.best?'Your best: '+S.best+' out of 15':'';
+ window.scrollTo(0,0);
+}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.v)));
 
 build();show();
-
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>

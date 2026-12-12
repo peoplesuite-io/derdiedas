@@ -1,0 +1,49 @@
+Hoffnung|die|hope|-ung: always die
+Heizung|die|heating|-ung: always die
+Zeichnung|die|drawing|-ung: always die
+Ordnung|die|order, tidiness|-ung: always die
+Schönheit|die|beauty|-heit: always die
+Dunkelheit|die|darkness|-heit: always die
+Einsamkeit|die|loneliness|-keit: always die
+Sauberkeit|die|cleanliness|-keit: always die
+Wissenschaft|die|science|-schaft: always die
+Nachbarschaft|die|neighbourhood|-schaft: always die
+Religion|die|religion|-ion: always die
+Diskussion|die|discussion|-ion: always die
+Tradition|die|tradition|-ion: always die
+Realität|die|reality|-tät: always die
+Kreativität|die|creativity|-tät: always die
+Bäckerei|die|bakery|-ei: always die
+Metzgerei|die|butcher's shop|-ei: always die
+Technik|die|technology|-ik: die
+Mathematik|die|maths|-ik: die
+Häuschen|das|little house|-chen: always das
+Kätzchen|das|kitten|-chen: always das
+Tischlein|das|little table|-lein: always das
+Rauchen|das|smoking|Verb used as a noun: always das (rauchen)
+Schreiben|das|writing|Verb used as a noun: always das (schreiben)
+Laufen|das|running|Verb used as a noun: always das (laufen)
+Studium|das|degree, studies|-um: das
+Gymnasium|das|grammar school|-um: das
+Visum|das|visa|-um: das
+Experiment|das|experiment|-ment: usually das
+Parlament|das|parliament|-ment: usually das
+Argument|das|argument|-ment: usually das
+Kino|das|cinema|Ending -o: usually das
+Radio|das|radio|Ending -o: usually das
+Video|das|video|Ending -o: usually das
+Dienstag|der|Tuesday|Days of the week: der
+Mittwoch|der|Wednesday|Days of the week: der
+Oktober|der|October|Months: der
+August|der|August|Months: der
+Feigling|der|coward|-ling: der
+Schmetterling|der|butterfly|-ling: der
+Liebling|der|darling, favourite|-ling: der
+Optimismus|der|optimism|-ismus: der
+Tourismus|der|tourism|-ismus: der
+Schlafzimmer|das|bedroom|Compound: last part decides (das Zimmer)
+Hausschlüssel|der|house key|Compound: last part decides (der Schlüssel)
+Haustür|die|front door|Compound: last part decides (die Tür)
+Kinderbuch|das|children's book|Compound: last part decides (das Buch)
+Apfelsaft|der|apple juice|Compound: last part decides (der Saft)
+Bushaltestelle|die|bus stop|Compound: last part decides (die Stelle)

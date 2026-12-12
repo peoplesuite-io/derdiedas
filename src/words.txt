@@ -1,0 +1,200 @@
+Mann|der|man|Male people: der
+Frau|die|woman|Female people: die
+Kind|das|child|Learn by heart: neutral for any child
+Tag|der|day|Learn by heart
+Jahr|das|year|Learn by heart
+Zeit|die|time|Learn by heart
+Mensch|der|person, human|Learn by heart
+Haus|das|house|Learn by heart
+Stadt|die|city, town|Learn by heart
+Land|das|country|Learn by heart
+Welt|die|world|Learn by heart
+Arbeit|die|work, job|Learn by heart
+Leben|das|life|Verb used as a noun: always das (leben)
+Weg|der|way, path|Learn by heart
+Freund|der|friend (male)|Male people: der
+Familie|die|family|Ending -e: usually die
+Vater|der|father|Male people: der
+Mutter|die|mother|Female people: die
+Sohn|der|son|Male people: der
+Tochter|die|daughter|Female people: die
+Bruder|der|brother|Male people: der
+Schwester|die|sister|Female people: die
+Mädchen|das|girl|-chen always wins: das, even for a girl
+Auto|das|car|Ending -o: usually das
+Buch|das|book|Learn by heart
+Wasser|das|water|Exception: most drinks are der, but das Wasser
+Kaffee|der|coffee|Most drinks are der
+Tee|der|tea|Most drinks are der
+Wein|der|wine|Most drinks are der
+Saft|der|juice|Most drinks are der
+Bier|das|beer|Exception: most drinks are der, but das Bier
+Milch|die|milk|Exception: most drinks are der, but die Milch
+Brot|das|bread|Learn by heart
+Brötchen|das|bread roll|-chen: always das
+Käse|der|cheese|Exception to -e: der Käse
+Butter|die|butter|Learn by heart
+Fleisch|das|meat|Learn by heart
+Obst|das|fruit|Learn by heart
+Gemüse|das|vegetables|Ge- words: often das
+Ei|das|egg|Learn by heart
+Apfel|der|apple|Learn by heart
+Kuchen|der|cake|Learn by heart
+Suppe|die|soup|Ending -e: usually die
+Essen|das|food, meal|Verb used as a noun: always das (essen)
+Frühstück|das|breakfast|Learn by heart
+Abendessen|das|dinner|Compound: last part decides (das Essen)
+Geld|das|money|Learn by heart
+Tisch|der|table|Learn by heart
+Stuhl|der|chair|Learn by heart
+Bett|das|bed|Learn by heart
+Zimmer|das|room|Learn by heart
+Fenster|das|window|Learn by heart
+Tür|die|door|Learn by heart
+Küche|die|kitchen|Ending -e: usually die
+Wohnung|die|flat, apartment|-ung: always die
+Kühlschrank|der|fridge|Compound: last part decides (der Schrank)
+Lampe|die|lamp|Ending -e: usually die
+Tasse|die|cup|Ending -e: usually die
+Flasche|die|bottle|Ending -e: usually die
+Glas|das|glass|Learn by heart
+Löffel|der|spoon|Learn by heart
+Messer|das|knife|Learn by heart
+Schlüssel|der|key|Learn by heart
+Tasche|die|bag|Ending -e: usually die
+Handy|das|mobile phone|Learn by heart
+Computer|der|computer|Machines ending -er: der
+Bild|das|picture|Learn by heart
+Foto|das|photo|Ending -o: usually das
+Brief|der|letter|Learn by heart
+Film|der|film|Learn by heart
+Spiel|das|game|Learn by heart
+Wort|das|word|Learn by heart
+Frage|die|question|Ending -e: usually die
+Antwort|die|answer|Learn by heart
+Sprache|die|language|Ending -e: usually die
+Geschichte|die|story, history|Ending -e beats Ge-: die
+Problem|das|problem|Learn by heart
+Idee|die|idea|Learn by heart
+Sache|die|thing, matter|Ending -e: usually die
+Thema|das|topic|Learn by heart
+Ende|das|end|Exception to -e: das Ende
+Anfang|der|beginning|Learn by heart
+Name|der|name|Exception to -e: der Name
+Kopf|der|head|Learn by heart
+Gesicht|das|face|Ge- words: often das
+Auge|das|eye|Exception to -e: das Auge
+Ohr|das|ear|Learn by heart
+Mund|der|mouth|Learn by heart
+Hand|die|hand|Learn by heart
+Arm|der|arm|Learn by heart
+Bein|das|leg|Learn by heart
+Fuß|der|foot|Learn by heart
+Herz|das|heart|Learn by heart
+Haar|das|hair|Learn by heart
+Straße|die|street|Ending -e: usually die
+Platz|der|square, space|Learn by heart
+Bahnhof|der|train station|Compound: last part decides (der Hof)
+Flughafen|der|airport|Compound: last part decides (der Hafen)
+Zug|der|train|Learn by heart
+Bus|der|bus|Learn by heart
+Fahrrad|das|bicycle|Compound: last part decides (das Rad)
+Flugzeug|das|aeroplane|Compound: last part decides (das Zeug)
+Schiff|das|ship|Learn by heart
+Brücke|die|bridge|Ending -e: usually die
+Kirche|die|church|Ending -e: usually die
+Schule|die|school|Ending -e: usually die
+Universität|die|university|-tät: always die
+Büro|das|office|Ending -o: usually das
+Hotel|das|hotel|Learn by heart
+Restaurant|das|restaurant|Learn by heart
+Museum|das|museum|-um: das
+Zentrum|das|centre|-um: das
+Bank|die|bank|Learn by heart
+Polizei|die|police|-ei: always die
+Markt|der|market|Learn by heart
+Laden|der|shop|Learn by heart
+Montag|der|Monday|Days of the week: der
+Wochenende|das|weekend|Compound: last part decides (das Ende)
+Woche|die|week|Ending -e: usually die
+Monat|der|month|Learn by heart
+Januar|der|January|Months: der
+Sommer|der|summer|Seasons: der
+Winter|der|winter|Seasons: der
+Frühling|der|spring|Seasons: der, and -ling is der too
+Herbst|der|autumn|Seasons: der
+Morgen|der|morning|Times of day: der (except die Nacht)
+Abend|der|evening|Times of day: der (except die Nacht)
+Nacht|die|night|Exception: times of day are der, but die Nacht
+Stunde|die|hour|Ending -e: usually die
+Minute|die|minute|Ending -e: usually die
+Uhr|die|clock, o'clock|Learn by heart
+Wetter|das|weather|Learn by heart
+Regen|der|rain|Weather: der
+Schnee|der|snow|Weather: der
+Wind|der|wind|Weather: der
+Sonne|die|sun|Ending -e: usually die
+Himmel|der|sky|Learn by heart
+Berg|der|mountain|Learn by heart
+Meer|das|sea|Learn by heart
+Baum|der|tree|Learn by heart
+Blume|die|flower|Ending -e: usually die
+Hund|der|dog|Learn by heart
+Katze|die|cat|Ending -e: usually die
+Tier|das|animal|Learn by heart
+Musik|die|music|-ik: die
+Zeitung|die|newspaper|-ung: always die
+Rechnung|die|bill, invoice|-ung: always die
+Meinung|die|opinion|-ung: always die
+Erfahrung|die|experience|-ung: always die
+Entscheidung|die|decision|-ung: always die
+Freiheit|die|freedom|-heit: always die
+Gesundheit|die|health|-heit: always die
+Möglichkeit|die|possibility|-keit: always die
+Gesellschaft|die|society, company|-schaft: always die
+Freundschaft|die|friendship|-schaft: always die
+Mannschaft|die|team|-schaft: always die
+Information|die|information|-ion: always die
+Situation|die|situation|-ion: always die
+Firma|die|company, firm|Learn by heart
+Lehrer|der|teacher (male)|Male people: der
+Arzt|der|doctor (male)|Male people: der
+Chef|der|boss (male)|Male people: der
+Kollege|der|colleague (male)|Exception to -e: male people win, der
+Kunde|der|customer (male)|Exception to -e: male people win, der
+Gespräch|das|conversation|Ge- words: often das
+Geschenk|das|present, gift|Ge- words: often das
+Gebäude|das|building|Ge- words: often das
+Getränk|das|drink|Ge- words: often das
+Gefühl|das|feeling|Ge- words: often das
+Geschäft|das|shop, business|Ge- words: often das
+Gehalt|das|salary|Ge- words: often das
+Gedanke|der|thought|Exception: der Gedanke breaks both Ge- and -e
+Dokument|das|document|-ment: usually das
+Medikament|das|medicine|-ment: usually das
+Moment|der|moment|Exception: -ment is usually das, but der Moment
+Ergebnis|das|result|-nis: often das
+Treffen|das|meeting|Verb used as a noun: always das (treffen)
+Termin|der|appointment|Learn by heart
+Urlaub|der|holiday|Learn by heart
+Vertrag|der|contract|Learn by heart
+Preis|der|price|Learn by heart
+Fehler|der|mistake|Learn by heart
+Plan|der|plan|Learn by heart
+Ziel|das|goal|Learn by heart
+Team|das|team|Learn by heart
+Projekt|das|project|Learn by heart
+Interesse|das|interest|Exception to -e: das Interesse
+Nummer|die|number|Learn by heart
+Adresse|die|address|Ending -e: usually die
+Gruppe|die|group|Ending -e: usually die
+Reise|die|trip, journey|Ending -e: usually die
+Liebe|die|love|Ending -e: usually die
+Farbe|die|colour|Ending -e: usually die
+Kultur|die|culture|-ur: usually die
+Natur|die|nature|-ur: usually die
+Person|die|person|-on: usually die
+Miete|die|rent|Ending -e: usually die
+Pause|die|break|Ending -e: usually die
+Licht|das|light|Learn by heart
+Lied|das|song|Learn by heart
