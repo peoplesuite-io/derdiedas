@@ -38,7 +38,7 @@ nav button[aria-current=true]{background:var(--card);color:var(--ink);box-shadow
 .bar{display:flex;align-items:center;gap:10px;font:800 14px Nunito;color:var(--mut)}
 .meter{flex:1;height:14px;border-radius:10px;background:var(--line);overflow:hidden;position:relative}
 .meter i{display:block;height:100%;border-radius:10px;background:var(--ink);width:0;transition:width .35s cubic-bezier(.3,1.4,.5,1);position:relative}
-#prog{background:linear-gradient(90deg,var(--der),var(--die) 55%,var(--das));background-size:340px 100%}
+#prog{background:linear-gradient(90deg,var(--der),var(--die) 55%,var(--das));background-size:max(340px,100vw) 100%}
 #prog:after{content:"";position:absolute;left:6px;right:6px;top:3px;height:3px;border-radius:3px;background:#ffffff70}
 .card{position:relative;flex:1;min-height:290px;border-radius:30px;background:var(--card);border:2px solid var(--line);border-bottom-width:7px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:34px 18px 36px;transition:background .2s,border-color .2s,color .2s;overflow:hidden}
 .card .tag{position:absolute;top:14px;left:16px;font:800 13px Nunito;color:var(--mut);background:var(--soft);border-radius:10px;padding:3px 10px}
@@ -316,8 +316,9 @@ function show(){
  document.querySelectorAll('#btns button').forEach(b=>{b.disabled=false;b.classList.remove('picked')});
  $('unsure').disabled=false;
  $('left').textContent=mode==='test'?'Score '+testScore:Q.length+' to go';
- $('prog').style.width=(total?done/total*100:0)+'%';
+ drawProg();
 }
+function drawProg(){$('prog').style.width=(total?(total-Q.length)/total*100:0)+'%'}
 function logFirst(ok){const k=today();const d=S.log[k]||[0,0];d[1]++;if(ok)d[0]++;S.log[k]=d;
  const keys=Object.keys(S.log).sort();while(keys.length>60)delete S.log[keys.shift()]}
 function answer(a){
@@ -343,6 +344,7 @@ function answer(a){
  document.querySelectorAll('#btns button').forEach(b=>{b.disabled=b.dataset.a!==cur.a&&b.dataset.a!==a;b.classList.toggle('picked',!ok&&!unsure&&b.dataset.a===a)});
  $('unsure').disabled=true;
  $('left').textContent=mode==='test'?'Score '+testScore:Q.length+' to go';
+ drawProg();
  if(S.sound)play(cur);
 }
 function finish(){
