@@ -1,0 +1,96 @@
+Ich brauche _ Schirm.|d|Schirm|a|brauchen|I need the umbrella.
+Es regnet. Hast du _ Schirm?|e|Schirm|a|haben|It's raining. Do you have an umbrella?
+_ Schirm ist im Auto.|d|Schirm|n|sein|The umbrella is in the car.
+Ich finde _ Pass nicht.|d|Pass|a|finden|I can't find the passport.
+Wo ist _ Pass?|d|Pass|n|sein|Where is the passport?
+Er hat noch _ Pass.|k|Pass|a|haben|He doesn't have a passport yet.
+Ich kaufe heute _ Mantel.|e|Mantel|a|kaufen|I'm buying a coat today.
+_ Mantel ist sehr warm.|d|Mantel|n|sein|The coat is very warm.
+Im Sommer brauche ich _ Mantel.|k|Mantel|a|brauchen|In summer I don't need a coat.
+Hast du _ Stift für mich?|e|Stift|a|haben|Do you have a pen for me?
+Das ist _ Stift.|e|Stift|n|sein|That is a pen.
+Ich lese _ Brief.|d|Brief|a|lesen|I'm reading the letter.
+_ Kopfhörer kostet 80 Euro.|d|Kopfhörer|n|kosten|The headphones cost 80 euros.
+Ich möchte _ Kaffee, bitte.|e|Kaffee|a|möchten|I'd like a coffee, please.
+_ Kaffee ist kalt.|d|Kaffee|n|sein|The coffee is cold.
+Heute trinke ich _ Kaffee.|k|Kaffee|a|trinken|I'm not drinking any coffee today.
+Wir essen _ Salat.|e|Salat|a|essen|We're eating a salad.
+_ Salat schmeckt gut.|d|Salat|n|schmecken|The salad tastes good.
+Ich mag _ Joghurt.|k|Joghurt|a|mögen|I don't like yoghurt.
+_ Joghurt ist im Kühlschrank.|d|Joghurt|n|sein|The yoghurt is in the fridge.
+Sie macht _ Schokoladenkuchen.|e|Schokoladenkuchen|a|machen|She's making a chocolate cake.
+Wer hat _ Kuchen gegessen?|d|Kuchen|a|essen|Who ate the cake?
+Das ist _ Kuchen, das ist Brot!|k|Kuchen|n|sein|That's not a cake, that's bread!
+Der Mann isst _ Fisch.|d|Fisch|a|essen|The man is eating the fish.
+_ Fisch schwimmt im Meer.|d|Fisch|n|schwimmen|The fish is swimming in the sea.
+Ich esse _ Fisch.|k|Fisch|a|essen|I don't eat fish.
+Im Büro habe ich _ Laptop.|e|Laptop|a|haben|I have a laptop at the office.
+_ Laptop ist neu.|d|Laptop|n|sein|The laptop is new.
+Wir haben zu Hause _ Drucker.|k|Drucker|a|haben|We don't have a printer at home.
+Siehst du _ Hund?|d|Hund|a|sehen|Do you see the dog?
+_ Hund schläft auf dem Sofa.|d|Hund|n|schlafen|The dog is sleeping on the sofa.
+Meine Schwester hat _ Hund.|e|Hund|a|haben|My sister has a dog.
+Das ist _ Hund.|e|Hund|n|sein|That is a dog.
+Ich habe morgen _ Termin.|e|Termin|a|haben|I have an appointment tomorrow.
+_ Termin ist um zehn Uhr.|d|Termin|n|sein|The appointment is at ten o'clock.
+Heute habe ich _ Termin.|k|Termin|a|haben|I have no appointment today.
+Es gibt _ Plan.|e|Plan|a|es gibt|There is a plan.
+Es gibt hier _ Bahnhof.|k|Bahnhof|a|es gibt|There's no train station here.
+Hier gibt es _ Supermarkt.|e|Supermarkt|a|es gibt|There's a supermarket here.
+Wir suchen _ Tisch für vier Personen.|e|Tisch|a|suchen|We're looking for a table for four.
+_ Tisch ist frei.|d|Tisch|n|sein|The table is free.
+Ich habe _ Schlüssel.|d|Schlüssel|a|haben|I have the key.
+Das ist _ Schlüssel für mein Büro.|k|Schlüssel|n|sein|That's not a key for my office.
+Kennst du _ Film?|d|Film|a|kennen|Do you know the film?
+_ Film beginnt um acht.|d|Film|n|beginnen|The film starts at eight.
+_ Film finde ich super.|d|Film|a|finden|I think the film is great.
+_ Wein trinke ich nicht.|d|Wein|a|trinken|I'm not drinking the wine.
+Wir besuchen heute _ Chef.|d|Chef|a|besuchen|We're visiting the boss today.
+_ Kellner bringt das Essen.|d|Kellner|n|bringen|The waiter brings the food.
+Ich frage _ Kellner.|d|Kellner|a|fragen|I'm asking the waiter.
+Ich unterschreibe _ Vertrag.|d|Vertrag|a|unterschreiben|I'm signing the contract.
+_ Vertrag ist fertig.|d|Vertrag|n|sein|The contract is ready.
+Ich suche _ Tasche.|d|Tasche|a|suchen|I'm looking for the bag.
+_ Tasche ist zu klein.|d|Tasche|n|sein|The bag is too small.
+Sie kauft _ Tasche.|e|Tasche|a|kaufen|She's buying a bag.
+Ich habe _ Kreditkarte.|k|Kreditkarte|a|haben|I don't have a credit card.
+Wo ist _ Kreditkarte?|d|Kreditkarte|n|sein|Where is the credit card?
+Wir nehmen _ Flasche Wein.|e|Flasche|a|nehmen|We'll take a bottle of wine.
+Er isst _ Tomate.|e|Tomate|a|essen|He's eating a tomato.
+Das ist _ Tomate.|k|Tomate|n|sein|That's not a tomato.
+Ich höre _ Oper gern.|d|Oper|a|hören|I like listening to the opera.
+_ Kuh frisst Gras.|d|Kuh|n|fressen|The cow eats grass.
+Der Bauer hat _ Kuh.|e|Kuh|a|haben|The farmer has a cow.
+_ Katze trinkt Milch.|d|Katze|n|trinken|The cat is drinking milk.
+Ich möchte _ Katze.|e|Katze|a|möchten|I'd like a cat.
+Verstehst du _ Lehrerin?|d|Lehrerin|a|verstehen|Do you understand the teacher?
+_ Lehrerin ist nett.|d|Lehrerin|n|sein|The teacher is nice.
+Ich bezahle _ Rechnung.|d|Rechnung|a|bezahlen|I'm paying the bill.
+Hast du _ Frage?|e|Frage|a|haben|Do you have a question?
+Das ist _ gute Idee.|e|Idee|n|sein|That's a good idea.
+In der Wohnung gibt es _ Waschmaschine.|k|Waschmaschine|a|es gibt|There's no washing machine in the flat.
+Wir suchen _ Wohnung in Berlin.|e|Wohnung|a|suchen|We're looking for a flat in Berlin.
+Ich habe _ Zeit.|k|Zeit|a|haben|I have no time.
+Ich habe _ Fahrrad.|e|Fahrrad|a|haben|I have a bicycle.
+_ Fahrrad ist kaputt.|d|Fahrrad|n|sein|The bicycle is broken.
+Er hat _ Auto.|k|Auto|a|haben|He doesn't have a car.
+Wir kaufen _ Auto.|d|Auto|a|kaufen|We're buying the car.
+Ich möchte _ Brötchen, bitte.|e|Brötchen|a|möchten|I'd like a bread roll, please.
+_ Brötchen ist frisch.|d|Brötchen|n|sein|The bread roll is fresh.
+Sie hat _ Kaninchen.|e|Kaninchen|a|haben|She has a rabbit.
+_ Kaninchen heißt Oskar.|d|Kaninchen|n|heißen|The rabbit is called Oskar.
+Ich suche _ Handy.|d|Handy|a|suchen|I'm looking for the phone.
+Das ist _ Handy.|e|Handy|n|sein|That is a mobile phone.
+Ich trinke _ Bier.|k|Bier|a|trinken|I'm not drinking any beer.
+_ Bier ist kalt.|d|Bier|n|sein|The beer is cold.
+Wir haben _ Problem.|e|Problem|a|haben|We have a problem.
+Das ist _ Problem.|k|Problem|n|sein|That's not a problem.
+Liest du _ Buch?|d|Buch|a|lesen|Are you reading the book?
+_ Kind spielt im Garten.|d|Kind|n|spielen|The child is playing in the garden.
+Ich habe _ Geld.|k|Geld|a|haben|I have no money.
+Ich brauche _ Schuhe.|d|Schuhe|a|brauchen|I need the shoes.
+_ Schuhe sind zu groß.|d|Schuhe|n|sein|The shoes are too big.
+Ich mag _ Tomaten.|k|Tomaten|a|mögen|I don't like tomatoes.
+_ Tomaten sind rot.|d|Tomaten|n|sein|The tomatoes are red.
+Wir haben _ Kinder.|k|Kinder|a|haben|We have no children.
+Siehst du _ Kinder?|d|Kinder|a|sehen|Do you see the children?

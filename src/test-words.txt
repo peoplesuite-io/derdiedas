@@ -1,20 +1,20 @@
-Hoffnung|die|hope|-ung: always die
-Heizung|die|heating|-ung: always die
-Zeichnung|die|drawing|-ung: always die
-Ordnung|die|order, tidiness|-ung: always die
+Hoffnung|die|hope|-ung: almost always die
+Heizung|die|heating|-ung: almost always die
+Zeichnung|die|drawing|-ung: almost always die
+Ordnung|die|order, tidiness|-ung: almost always die
 Schönheit|die|beauty|-heit: always die
 Dunkelheit|die|darkness|-heit: always die
 Einsamkeit|die|loneliness|-keit: always die
 Sauberkeit|die|cleanliness|-keit: always die
 Wissenschaft|die|science|-schaft: always die
 Nachbarschaft|die|neighbourhood|-schaft: always die
-Religion|die|religion|-ion: always die
-Diskussion|die|discussion|-ion: always die
-Tradition|die|tradition|-ion: always die
+Religion|die|religion|-ion: almost always die
+Diskussion|die|discussion|-ion: almost always die
+Tradition|die|tradition|-ion: almost always die
 Realität|die|reality|-tät: always die
 Kreativität|die|creativity|-tät: always die
-Bäckerei|die|bakery|-ei: always die
-Metzgerei|die|butcher's shop|-ei: always die
+Bäckerei|die|bakery|-ei: usually die
+Metzgerei|die|butcher's shop|-ei: usually die
 Technik|die|technology|-ik: die
 Mathematik|die|maths|-ik: die
 Häuschen|das|little house|-chen: always das

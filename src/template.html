@@ -13,54 +13,54 @@
 <link rel="icon" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <title>der die das</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:Nunito;src:url(nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
 /* Classic article colours, playful build: chunky rounded type, buttons with depth, colour floods on answer. */
 :root{color-scheme:light dark;
---bg:light-dark(#f7f8fb,#11141a);--ink:light-dark(#1e2430,#eef1f6);--mut:light-dark(#7d8697,#99a3b4);--line:light-dark(#e4e7ee,#2a303b);--card:light-dark(#ffffff,#1a1f28);--soft:light-dark(#eef0f5,#222833);
---der:#2b6cff;--derd:#1a4fd0;--die:#f0384f;--died:#c41f36;--das:#1fb36b;--dasd:#13874f}
+--bg:light-dark(#f7f8fb,#11141a);--ink:light-dark(#1e2430,#eef1f6);--mut:light-dark(#5f6879,#a3adbd);--line:light-dark(#e4e7ee,#2a303b);--card:light-dark(#ffffff,#1a1f28);--soft:light-dark(#eef0f5,#222833);
+--der:#2563f5;--derd:#1747c0;--die:#d92840;--died:#a81a2f;--das:#0e8450;--dasd:#085f38;
+--dert:light-dark(#2563f5,#6f9bff);--diet:light-dark(#d92840,#ff7183);--dast:light-dark(#0e8450,#35c283)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:600 16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 .wrap{max-width:540px;margin:0 auto;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));min-height:100dvh;display:flex;flex-direction:column;gap:12px}
 header{display:flex;align-items:center;gap:8px}
 h1{font:900 26px/1 Nunito,sans-serif;margin:0;letter-spacing:-.02em;margin-right:auto}
-h1 b:nth-child(1){color:var(--der)}h1 b:nth-child(2){color:var(--die)}h1 b:nth-child(3){color:var(--das)}
+h1 b:nth-child(1){color:var(--dert)}h1 b:nth-child(2){color:var(--diet)}h1 b:nth-child(3){color:var(--dast)}
 .chip,.icon-btn{background:var(--card);border:2px solid var(--line);border-bottom-width:4px;border-radius:14px;color:var(--ink)}
-.chip{display:flex;align-items:center;gap:5px;padding:5px 11px;font:900 16px Nunito}
+.chip{display:flex;align-items:center;gap:5px;padding:5px 11px;font:900 16px Nunito,system-ui,sans-serif}
 .chip svg{width:16px;height:16px}
 .icon-btn{width:44px;height:44px;display:grid;place-items:center;cursor:pointer;padding:0}
 .icon-btn svg{width:22px;height:22px}
 .icon-btn:active{transform:translateY(2px);border-bottom-width:2px}
-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--soft);border-radius:16px;padding:4px}
-nav button{border:0;background:none;color:var(--mut);font:800 14px Nunito;padding:8px 2px;border-radius:12px;min-height:40px;cursor:pointer}
+nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;background:var(--soft);border-radius:16px;padding:4px}
+nav button{border:0;background:none;color:var(--mut);font:800 14px Nunito,system-ui,sans-serif;padding:8px 2px;border-radius:12px;min-height:40px;cursor:pointer}
 nav button[aria-current=true]{background:var(--card);color:var(--ink);box-shadow:0 2px 0 var(--line)}
-.bar{display:flex;align-items:center;gap:10px;font:800 14px Nunito;color:var(--mut)}
+.bar{display:flex;align-items:center;gap:10px;font:800 14px Nunito,system-ui,sans-serif;color:var(--mut)}
 .meter{flex:1;height:14px;border-radius:10px;background:var(--line);overflow:hidden;position:relative}
 .meter i{display:block;height:100%;border-radius:10px;background:var(--ink);width:0;transition:width .35s cubic-bezier(.3,1.4,.5,1);position:relative}
 #prog{background:linear-gradient(90deg,var(--der),var(--die) 55%,var(--das));background-size:max(340px,100vw) 100%}
 #prog:after{content:"";position:absolute;left:6px;right:6px;top:3px;height:3px;border-radius:3px;background:#ffffff70}
 .card{position:relative;flex:1;min-height:290px;border-radius:30px;background:var(--card);border:2px solid var(--line);border-bottom-width:7px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:34px 18px 36px;transition:background .2s,border-color .2s,color .2s;overflow:hidden}
-.card .tag{position:absolute;top:14px;left:16px;font:800 13px Nunito;color:var(--mut);background:var(--soft);border-radius:10px;padding:3px 10px}
-.card .art{font:900 clamp(32px,9vw,42px)/1 Nunito;height:0;opacity:0;overflow:hidden}
+.card .tag{position:absolute;top:14px;left:16px;font:800 13px Nunito,system-ui,sans-serif;color:var(--mut);background:var(--soft);border-radius:10px;padding:3px 10px}
+.card .art{font:900 clamp(32px,9vw,42px)/1 Nunito,system-ui,sans-serif;height:0;opacity:0;overflow:hidden}
 .card.shown .art{height:auto;opacity:1;margin-bottom:2px}
-.card .word{font:900 clamp(40px,13vw,66px)/1.02 Nunito;letter-spacing:-.03em;overflow-wrap:anywhere}
-.card .en{font:800 18px Nunito;color:var(--mut);margin-top:8px}
-.card .hint{margin-top:16px;font:800 15px Nunito;max-width:32ch;border-radius:14px;padding:8px 14px;background:#ffffff26}
+.card .word{font:900 clamp(40px,13vw,66px)/1.02 Nunito,system-ui,sans-serif;letter-spacing:-.03em;overflow-wrap:anywhere}
+.card .en{font:800 18px Nunito,system-ui,sans-serif;color:var(--mut);margin-top:8px}
+.card .hint{margin-top:16px;font:800 15px Nunito,system-ui,sans-serif;max-width:32ch;border-radius:14px;padding:8px 14px;background:#00000026}
 .card .hint:empty{display:none}
-.card .tapnext{position:absolute;bottom:12px;font:700 13px Nunito;opacity:.85}
+.card .tapnext{position:absolute;bottom:12px;font:700 13px Nunito,system-ui,sans-serif;opacity:.85}
 .card.der,.card.die,.card.das{color:#fff;cursor:pointer}
 .card.der{--c:var(--der);background:var(--der);border-color:var(--derd)}.card.die{--c:var(--die);background:var(--die);border-color:var(--died)}.card.das{--c:var(--das);background:var(--das);border-color:var(--dasd)}
-.card.der .en,.card.die .en,.card.das .en{color:#ffffffd0}.card.der .tag,.card.die .tag,.card.das .tag{color:#ffffffd0;background:#ffffff26}
+.card.der .en,.card.die .en,.card.das .en{color:#fff}.card.der .tag,.card.die .tag,.card.das .tag{color:#fff;background:#00000026}
 .verdict{display:flex;flex-direction:column;align-items:center;gap:4px;margin-bottom:10px}
-.verdict .mk{display:grid;place-items:center;width:70px;height:70px;border-radius:50%;box-shadow:0 6px 0 #0002;font:900 34px/1 Nunito}
+.verdict .mk{display:grid;place-items:center;width:70px;height:70px;border-radius:50%;box-shadow:0 6px 0 #0002;font:900 34px/1 Nunito,system-ui,sans-serif}
 .verdict .mk svg{width:38px;height:38px}
 .verdict.ok .mk{background:#fff;color:var(--c);transform:rotate(-8deg);animation:pop .45s cubic-bezier(.3,1.5,.5,1)}
 .verdict.no .mk{background:#1e2430;color:#fff;transform:rotate(6deg)}
 .verdict.unsure .mk{background:#ffffff33;color:#fff}
-.verdict #vt{font:900 15px Nunito;opacity:.9}
+.verdict #vt{font:900 15px Nunito,system-ui,sans-serif;opacity:.9}
 @keyframes pop{0%{transform:scale(.3) rotate(-30deg)}60%{transform:scale(1.15) rotate(-4deg)}100%{transform:scale(1) rotate(-8deg)}}
-.was{font:800 16px Nunito;background:#0003;border-radius:12px;padding:4px 12px;margin-bottom:8px}.was s{text-decoration-thickness:3px}
+.was{font:800 16px Nunito,system-ui,sans-serif;background:#0003;border-radius:12px;padding:4px 12px;margin-bottom:8px}.was s{text-decoration-thickness:3px}
 @keyframes shake{0%,100%{transform:none}20%{transform:translateX(-12px)}40%{transform:translateX(10px)}60%{transform:translateX(-7px)}80%{transform:translateX(4px)}}
 .card.shake{animation:shake .4s}
 .conf{position:absolute;inset:0;pointer-events:none;z-index:0}
@@ -68,31 +68,31 @@ nav button[aria-current=true]{background:var(--card);color:var(--ink);box-shadow
 .conf i{position:absolute;width:9px;height:15px;border-radius:3px;background:#ffd23f;opacity:0;animation:fall 1s ease-out forwards}
 .conf i:nth-child(3n){background:#fff;width:9px;height:9px;border-radius:50%}
 @keyframes fall{0%{opacity:1;transform:translate(0,0) rotate(0)}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r))}}
-.btns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end;min-height:72px}
-.btns button{border:0;border-bottom:6px solid;border-radius:20px;height:72px;color:#fff;font:900 28px Nunito;cursor:pointer;transition:opacity .2s}
+.btns{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:10px;align-items:end;min-height:72px}
+.btns button{border:0;border-bottom:6px solid;border-radius:20px;height:72px;color:#fff;font:900 28px Nunito,system-ui,sans-serif;cursor:pointer;transition:opacity .2s}
 .btns button:active{transform:translateY(4px);border-bottom-width:2px;height:68px}
 .btns .der{background:var(--der);border-color:var(--derd)}.btns .die{background:var(--die);border-color:var(--died)}.btns .das{background:var(--das);border-color:var(--dasd)}
 .btns button:disabled{opacity:.25}
 .btns button.picked{opacity:1;outline:4px solid var(--ink);outline-offset:3px;text-decoration:line-through;text-decoration-thickness:3px}
-.unsure-btn{border:2px dashed var(--line);background:none;color:var(--mut);font:800 15px Nunito;border-radius:16px;min-height:46px;cursor:pointer;width:100%}
+.unsure-btn{border:2px dashed var(--line);background:none;color:var(--mut);font:800 15px Nunito,system-ui,sans-serif;border-radius:16px;min-height:46px;cursor:pointer;width:100%}
 .unsure-btn:disabled{opacity:.3}
 button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--der);outline-offset:2px}
 .row{display:flex;gap:10px;align-items:center;justify-content:center}
-.ghost{background:var(--card);border:2px solid var(--line);border-bottom-width:4px;color:var(--ink);font:800 15px Nunito;border-radius:14px;padding:9px 16px;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.ghost{background:var(--card);border:2px solid var(--line);border-bottom-width:4px;color:var(--ink);font:800 15px Nunito,system-ui,sans-serif;border-radius:14px;padding:9px 16px;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
 .ghost:active{transform:translateY(2px);border-bottom-width:2px}
 .ghost svg{width:18px;height:18px}
-.solid{border:0;border-bottom:5px solid var(--derd);background:var(--der);color:#fff;font:900 17px Nunito;border-radius:16px;padding:12px 22px;min-height:52px;cursor:pointer}
+.solid{border:0;border-bottom:5px solid var(--derd);background:var(--der);color:#fff;font:900 17px Nunito,system-ui,sans-serif;border-radius:16px;padding:12px 22px;min-height:52px;cursor:pointer}
 .solid:active{transform:translateY(3px);border-bottom-width:2px}
 .done{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;padding:30px 10px}
-.done h2{font:900 38px/1.05 Nunito;margin:0;letter-spacing:-.02em}
+.done h2{font:900 38px/1.05 Nunito,system-ui,sans-serif;margin:0;letter-spacing:-.02em}
 .done p{margin:0;color:var(--mut);max-width:36ch}
-.big-streak{font:900 64px/1 Nunito;display:flex;align-items:center;gap:4px}
-h2.sec{font:900 30px/1.05 Nunito;margin:6px 0 0;letter-spacing:-.02em}
-h3.sub{font:900 19px Nunito;margin:18px 0 8px}
+.big-streak{font:900 64px/1 Nunito,system-ui,sans-serif;display:flex;align-items:center;gap:4px}
+h2.sec{font:900 30px/1.05 Nunito,system-ui,sans-serif;margin:6px 0 0;letter-spacing:-.02em}
+h3.sub{font:900 19px Nunito,system-ui,sans-serif;margin:18px 0 8px}
 .rules{display:grid;gap:10px}
 .rule{border-radius:18px;padding:14px 16px;background:var(--card);border:2px solid var(--line);border-bottom-width:4px;border-left:8px solid}
 .rule.der{border-left-color:var(--der)}.rule.die{border-left-color:var(--die)}.rule.das{border-left-color:var(--das)}.rule.all{border-left-color:var(--mut)}
-.rule h3{margin:0 0 2px;font:900 18px/1.2 Nunito}
+.rule h3{margin:0 0 2px;font:900 18px/1.2 Nunito,system-ui,sans-serif}
 .rule p{margin:0;font-size:15px}.rule small{display:block;color:var(--mut);font-size:14px;margin-top:4px}
 .callout{background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:22px;padding:16px;display:grid;gap:10px}
 .callout p{margin:0}
@@ -102,25 +102,40 @@ h3.sub{font:900 19px Nunito;margin:18px 0 8px}
 .day{display:grid;grid-template-columns:4.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:14px}
 .day .meter i{background:var(--das)}.day span:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--mut)}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.stat{background:var(--card);border:2px solid var(--line);border-bottom-width:4px;border-radius:18px;padding:12px}.stat b{display:block;font:900 30px/1 Nunito}.stat span{font-size:13px;color:var(--mut)}
+.stat{background:var(--card);border:2px solid var(--line);border-bottom-width:4px;border-radius:18px;padding:12px}.stat b{display:block;font:900 30px/1 Nunito,system-ui,sans-serif}.stat span{font-size:13px;color:var(--mut)}
 .set{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-top:2px solid var(--line)}
-select,input[type=text]{font:700 16px Nunito;padding:8px 12px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);min-height:46px}
+select,input[type=text]{font:700 16px Nunito,system-ui,sans-serif;padding:8px 12px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);min-height:46px}
 form{display:grid;gap:10px}
 form label{font-size:14px;color:var(--mut);display:grid;gap:4px}
 .pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.pick button{border:2px solid var(--line);border-bottom-width:5px;background:var(--card);color:var(--ink);font:900 22px Nunito;border-radius:16px;min-height:52px;cursor:pointer}
+.pick button{border:2px solid var(--line);border-bottom-width:5px;background:var(--card);color:var(--ink);font:900 22px Nunito,system-ui,sans-serif;border-radius:16px;min-height:52px;cursor:pointer}
 .pick button[aria-pressed=true].der{background:var(--der);border-color:var(--derd);color:#fff}
 .pick button[aria-pressed=true].die{background:var(--die);border-color:var(--died);color:#fff}
 .pick button[aria-pressed=true].das{background:var(--das);border-color:var(--dasd);color:#fff}
 .suggest{font-size:14px;color:var(--mut);min-height:21px;margin:0}
 .mine{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .mine li{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:6px 6px 6px 14px}
-.mine b.der{color:var(--der)}.mine b.die{color:var(--die)}.mine b.das{color:var(--das)}
+.mine b.der{color:var(--dert)}.mine b.die{color:var(--diet)}.mine b.das{color:var(--dast)}
 .note{font-size:13px;color:var(--mut);font-weight:700}
-.toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:14px;font:800 14px Nunito;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:14px;font:800 14px Nunito,system-ui,sans-serif;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 [hidden]{display:none!important}
-@media(max-height:700px){.card{min-height:230px}}
+.btns .mix{background:linear-gradient(115deg,var(--der) 50%,var(--das) 50%);border-color:var(--ink)}
+.btns.four button{font-size:25px}
+.hear{position:absolute;top:10px;right:12px;z-index:2;width:44px;height:44px;border:0;border-radius:14px;background:#00000026;color:#fff;display:grid;place-items:center;cursor:pointer}
+.hear svg{width:22px;height:22px}
+.card.sent .word{font-size:clamp(27px,8vw,38px);line-height:1.2;letter-spacing:-.015em;text-wrap:balance;overflow-wrap:break-word}
+.gap{display:inline-block;min-width:2.1em;border-bottom:4px solid var(--mut);line-height:1}
+.fill{background:#fff;color:var(--c);border-radius:10px;padding:0 .22em}
+.card.sent .hint{max-width:36ch}
+.forms{width:100%;border-collapse:separate;border-spacing:4px;table-layout:fixed;font-weight:800;margin-top:12px}
+.forms th{font-size:13px;color:var(--mut);text-align:center;font-weight:800;padding:2px}
+.forms td{text-align:center;border-radius:10px;padding:8px 2px;background:var(--soft);line-height:1.35}
+.forms td.hit{background:var(--der);color:#fff}
+.forms th:first-child{text-align:left}
+@media(max-height:800px){.card{min-height:230px;padding:52px 16px 34px}.verdict .mk{width:54px;height:54px}.verdict .mk svg{width:30px;height:30px}.verdict{margin-bottom:6px}.btns button{height:66px}.card .hint{margin-top:10px}}
+@media(max-height:800px){.card.sent .word{font-size:clamp(25px,7vw,31px)}.card .hint{padding:6px 12px}.unsure-btn{min-height:44px}}
+@media(max-height:760px){.wrap{gap:8px;padding-bottom:8px}.card{min-height:190px;padding:46px 14px 30px}.verdict .mk{width:42px;height:42px}.verdict .mk svg{width:24px;height:24px}.btns button{height:58px}.unsure-btn:disabled{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 
@@ -134,8 +149,9 @@ form label{font-size:14px;color:var(--mut);display:grid;gap:4px}
   </header>
   <nav aria-label="Views">
     <button data-v="drill" aria-current="true">Drill</button>
+    <button data-v="cases">Cases</button>
     <button data-v="rules">Rules</button>
-    <button data-v="mine">My words</button>
+    <button data-v="mine">Words</button>
     <button data-v="stats">Progress</button>
   </nav>
 
@@ -143,23 +159,19 @@ form label{font-size:14px;color:var(--mut);display:grid;gap:4px}
     <div class="bar"><span id="left">Loading</span><div class="meter"><i id="prog"></i></div><button class="ghost" id="quit" hidden>End test</button></div>
     <div class="card" id="card" aria-live="polite">
       <div class="conf" id="conf"></div>
+      <button class="hear" id="speak" aria-label="Hear it" hidden></button>
       <span class="tag" id="tag"></span>
       <div class="verdict" id="verdict" hidden><span class="mk" id="mk"></span><span id="vt"></span></div>
       <div class="was" id="was" hidden></div>
       <div class="art" id="art">&nbsp;</div>
-      <div class="word" id="word"></div>
+      <div class="word" id="word" lang="de"></div>
       <div class="en" id="en"></div>
       <div class="hint" id="hint"></div>
       <div class="tapnext" id="tapnext" hidden>Tap the card for the next word</div>
     </div>
-    <div class="btns" id="btns">
-      <button class="der" data-a="der">der</button>
-      <button class="die" data-a="die">die</button>
-      <button class="das" data-a="das">das</button>
-    </div>
+    <div class="btns" id="btns"></div>
     <button class="unsure-btn" id="unsure">Not sure, show me</button>
-    <div class="row"><button class="ghost" id="speak" aria-label="Hear it"></button></div>
-  </section>
+      </section>
 
   <section id="fin" class="done" hidden>
     <div class="big-streak" id="finStreak" hidden></div>
@@ -169,8 +181,28 @@ form label{font-size:14px;color:var(--mut);display:grid;gap:4px}
     <p class="note" id="finNote">Coming back tomorrow does more for memory than grinding on today.</p>
   </section>
 
+  <section id="cases" hidden>
+    <h2 class="sec">Accusative</h2>
+    <p style="margin:6px 0 12px"><b>Only the masculine changes: der becomes den, ein becomes einen.</b> Ask "wen oder was?" about the verb. The answer is your accusative.</p>
+    <div class="callout">
+      <p>12 sentences, some nominative and some accusative. You decide which.</p>
+      <button class="solid" id="startCase">Start sentences</button>
+      <p class="note" id="caseStat"></p>
+    </div>
+    <table class="forms">
+      <thead><tr><th scope="col">Accusative</th><th scope="col">the</th><th scope="col">a</th><th scope="col">no</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">masculine</th><td class="hit">den</td><td class="hit">einen</td><td class="hit">keinen</td></tr>
+        <tr><th scope="row">feminine</th><td>die</td><td>eine</td><td>keine</td></tr>
+        <tr><th scope="row">neuter</th><td>das</td><td>ein</td><td>kein</td></tr>
+        <tr><th scope="row">plural</th><td>die</td><td>-</td><td>keine</td></tr>
+      </tbody>
+    </table>
+    <p class="note">In the nominative (the one doing it), masculine is der, ein, kein. The other rows are the same in both cases.</p>
+  </section>
+
   <section id="rules" hidden>
-    <h2 class="sec">Rules that do the heavy lifting</h2>
+    <h2 class="sec">Rules worth knowing</h2>
     <div class="callout" style="margin-top:12px">
       <p><b>Test yourself on words you've never seen.</b> 15 new nouns that follow the rules below. If you know the rules, you can work out the article.</p>
       <button class="solid" id="startTest">Start rule test</button>
@@ -191,6 +223,7 @@ form label{font-size:14px;color:var(--mut);display:grid;gap:4px}
         <button type="button" class="das" data-a="das" aria-pressed="false">das</button>
       </div>
       <label>English<input type="text" id="fEn" placeholder="e.g. meeting"></label>
+      <p class="note" style="margin:0"><a id="fCheck" href="https://www.dwds.de/" target="_blank" rel="noopener" style="color:inherit">Check the article in a dictionary</a></p>
       <button class="solid" type="submit">Add word</button>
       <p class="note" id="fMsg" style="margin:0"></p>
     </form>
@@ -225,6 +258,8 @@ form label{font-size:14px;color:var(--mut);display:grid;gap:4px}
 const parse=t=>t.trim().split('\n').map(l=>{const[w,a,e,h]=l.split('|');return{w,a,e,h,au:1}});
 const BASE=parse(`__WORDS__`);
 const TEST=parse(`__TEST__`);
+BASE.unshift(...parse(`__LESSON__`).map(x=>Object.assign(x,{l:17})));
+const CASES=`__CASES__`.trim().split('\n').map((l,i)=>{const[s,k,n,c,v,e]=l.split('|');return{id:i+1,s,k,n,c,v,e}});
 __RULES__
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -232,18 +267,28 @@ $('ruleList').innerHTML=RULES.map(r=>`<div class="rule ${r[0]}"><h3>${r[0]==='al
 
 // Rule-based guess for a noun the app has not seen.
 const DAYS=/^(montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag|januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember|frühling|sommer|herbst|winter)$/i;
+// Common word endings that are nouns themselves, so compounds of them can be worked out.
+const HEADS={der:'Kuchen Raum Baum Traum Hof Hafen Schrank Schein Rat Betrag Antrag Auftrag Beitrag Ausweis Kurs Dienst Verein Vorschlag Rucksack Drucker Supermarkt Park Turm Saal Flur Keller Balkon Boden Stock Knochen Teppich Spiegel Teller Topf Reis Pfeffer Zucker Sprung Schwung Geschmack Gewinn Geruch Name Kunde Kollege Leiter Berater Mitarbeiter Nachbar Junge Hals Rücken Finger Zahn Unfall Vorfall Zufall Bogen Fall Schritt Test Vortrag Umzug Ausflug Besuch Anruf Verkehr Hering Stress Lohn Vorstand Abschluss Anschluss Beschluss Tag Zug Weg',
+die:'Karte Maschine Frist Geburt Gefahr Geschichte Gewalt Gebühr Schrift Unterschrift Zahl Kraft Macht Pflicht Schicht Sicht Aussicht Absicht Nachricht Übersicht Steuer Versicherung Kasse Jacke Hose Bluse Mütze Brille Dusche Treppe Wand Decke Ecke Kanne Gabel Schüssel Schule Prüfung Klasse Fahrt Bahn Haltestelle Stelle Kultur Fähigkeit Nummer Feder Mauer Leiste Liste Akte Mappe Ausbildung Kündigung Probezeit Post Partei Stimme Kosten Uhr Tür',
+das:'Zeug Rad Amt Geschäft Gericht Gesetz Gebiet Gewicht Gerät Gefäß Stadion Papier Blatt Heft Regal Sofa Kissen Tuch Hemd Kleid Dach Schild Schloss Tor Feld Dorf Ufer Salz Öl Eis Studium Zeugnis Formular Schreiben Mittel Modell System Programm Netz Radio Ende Interesse Auge'};
+const NOT_HEAD=/(schwein|spinne|globus|preis|kreis|gramm|komitee|gesamt|rätsel)$/;
+const SPECIAL={ei:'das',spiegelei:'das',rührei:'das',osterei:'das',schwein:'das',brei:'der',papagei:'der',atlantik:'der',pazifik:'der',irrtum:'der',reichtum:'der',konsum:'der',ruhm:'der',zement:'der',drachen:'der',rachen:'der',stadion:'das',balkon:'der',junge:'der',affe:'der',löwe:'der',hase:'der',buchstabe:'der',friede:'der',wille:'der',glaube:'der',genuss:'der',gesang:'der',gestank:'der',geduld:'die',gemeinde:'die',gestalt:'die',gewähr:'die',gebärde:'die'};
+// Returns {a, h, sure}. "sure" is only for known words and compounds: the endings are guesses to check.
 function suggest(n){
- n=n.trim();if(n.length<2)return null;const l=n.toLowerCase();
- if(DAYS.test(l))return{a:'der',h:'Days, months and seasons: der'};
- if(/(chen|lein)$/.test(l))return{a:'das',h:'-chen and -lein: always das'};
- if(/(ung|heit|keit|schaft)$/.test(l))return{a:'die',h:'-'+l.match(/(ung|heit|keit|schaft)$/)[1]+': always die'};
- if(/(ion|tät|ei)$/.test(l))return{a:'die',h:'-'+l.match(/(ion|tät|ei)$/)[1]+': always die'};
- if(/ik$/.test(l))return{a:'die',h:'-ik: die'};
- if(/(ismus|ling)$/.test(l))return{a:'der',h:'-'+l.match(/(ismus|ling)$/)[1]+': der'};
- if(/(um|ment)$/.test(l))return{a:'das',h:'-'+l.match(/(um|ment)$/)[1]+': usually das'};
- if(/^ge/.test(l)&&!/e$/.test(l))return{a:'das',h:'Ge- words: often das'};
+ const l=n.trim().toLowerCase();if(l.length<2)return null;
+ if(SPECIAL[l])return{a:SPECIAL[l],h:'Learn by heart',sure:1};
+ if(DAYS.test(l))return{a:'der',h:'Days, months and seasons: der',sure:1};
+ let best=null;const see=(w,a)=>{const k=w.toLowerCase();if(l===k){best={w,a,x:1};return}
+  if(best&&best.x)return;if(l.endsWith(k)&&l.length-k.length>=(k.length<4?4:3)&&(!best||k.length>best.w.length))best={w,a}};
+ for(const a in HEADS)HEADS[a].split(' ').forEach(w=>see(w,a));
+ BASE.concat(TEST).forEach(x=>{if(x.w.length>3||l===x.w.toLowerCase())see(x.w,x.a)});
+ if(best&&best.x)return{a:best.a,h:'Learn by heart',sure:1};
+ if(best&&!NOT_HEAD.test(l))return{a:best.a,h:'Compound: last part decides ('+best.a+' '+best.w+')',sure:1};
+ const stem=e=>l.endsWith(e)&&/[aeiouyäöü]/.test(l.slice(0,-e.length));
+ const T=[['die',['heit','keit','schaft','tät'],'die'],['die',['ung','ion'],'almost always die'],['das',['chen','lein'],'das, if it means a small one'],['der',['ismus','ling'],'der'],['die',['ei','ik'],'usually die'],['das',['ment'],'usually das'],['das',['um'],'usually das']];
+ for(const[a,es,say]of T)for(const e of es)if(stem(e)&&!(e==='um'&&/(au|ä|ö|ü)m$|aum$/.test(l)))return{a,h:'-'+e+': '+say};
+ if(/^ge/.test(l)&&!/e$/.test(l))return null;
  if(/e$/.test(l))return{a:'die',h:'Ending -e: usually die'};
- for(const x of BASE.concat(S.my||[])){const k=x.w.toLowerCase();if(l.length>k.length+2&&l.endsWith(k))return{a:x.a,h:'Compound: last part decides ('+x.a+' '+x.w+')'}}
  return null;
 }
 
@@ -251,11 +296,11 @@ const IV=[0,1,3,7,14,30,90],KEY='ddd-v1';
 const dnum=d=>d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate();
 const today=()=>dnum(new Date());
 const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return dnum(d)};
-const fresh=()=>({c:{},day:0,nt:0,newPer:8,cap:30,sound:1,u:0,v:3,log:{},my:[],best:0});
+const fresh=()=>({c:{},day:0,nt:0,newPer:8,cap:30,sound:1,u:0,v:3,log:{},my:[],best:0,cs:{},cl:{},cr:[]});
 let S=fresh();
 try{const l=JSON.parse(localStorage.getItem(KEY));if(l&&l.c){if((l.v||0)<3){l.newPer=8;l.cap=30;l.v=3}S=Object.assign(fresh(),l)}}catch(e){}
 function save(){S.u=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Could not save on this phone')}}
-const all=()=>S.my.map(x=>Object.assign({mine:1},x,{h:x.h||'Your word'})).concat(BASE);
+const all=()=>{const own=new Set(S.my.map(x=>x.w.toLowerCase()));return S.my.map(x=>Object.assign({mine:1},x,{h:x.h||'Your word'})).concat(BASE.filter(x=>!own.has(x.w.toLowerCase())))};
 function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2200)}
 
 // ---------- Sound: recorded clips first, phone voice as backup ----------
@@ -265,10 +310,13 @@ const SS=window.speechSynthesis;let deVoice=null;
 function pickVoice(){try{const v=SS.getVoices();deVoice=v.find(x=>/^de[-_]DE/i.test(x.lang))||v.find(x=>/^de/i.test(x.lang))||null}catch(e){}}
 if(SS){pickVoice();try{SS.addEventListener('voiceschanged',pickVoice)}catch(e){}}
 function phoneSay(t){if(!SS)return;try{if(SS.speaking||SS.pending)SS.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';if(deVoice)u.voice=deVoice;u.rate=.85;SS.speak(u)}catch(e){}}
+let playId=0;
 function play(x){
- if(!x)return;const t=x.a+' '+x.w;
- if(!x.au){phoneSay(t);return}
- try{player.pause();player.src='audio/'+slug(t)+'.mp3';player.currentTime=0;const p=player.play();if(p&&p.catch)p.catch(()=>phoneSay(t))}catch(e){phoneSay(t)}
+ if(!x)return;const id=++playId,t=x.a+' '+x.w;try{if(SS)SS.cancel()}catch(e){}
+ if(!x.au&&!x.f){player.pause();phoneSay(t);return}
+ // Only fall back if this clip really failed, not because a newer one replaced it.
+ const fail=e=>{if(id===playId&&!(e&&e.name==='AbortError'))phoneSay(x.f?x.full:t)};
+ try{player.pause();player.src='audio/'+(x.f||slug(t))+'.mp3';const p=player.play();if(p&&p.catch)p.catch(fail)}catch(e){fail(e)}
 }
 const ICON_ON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
 const ICON_OFF='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l5 6M22 9l-5 6"/></svg>';
@@ -279,16 +327,16 @@ drawMute();
 const CHECK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>';
 const CROSS='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
 const FLAME='<svg viewBox="0 0 24 24"><path fill="#ff8a1f" d="M12 2c1 3.5 5 5.5 5 10.5A5 5 0 0 1 7 12.5c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5 1-9z"/><path fill="#ffd23f" d="M12 12c.6 1.6 2.5 2.4 2.5 4.5a2.5 2.5 0 0 1-5 0c0-1.6 1.6-2.4 2.5-4.5z"/></svg>';
-$('speak').innerHTML=ICON_ON.replace('<path d="M19 6a8.5 8.5 0 0 1 0 12"/>','')+'Hear it';
+$('speak').innerHTML=ICON_ON.replace('<path d="M19 6a8.5 8.5 0 0 1 0 12"/>','')
 function confetti(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const c=$('conf');let h='';
  for(let i=0;i<14;i++){const a=Math.random()*Math.PI*2,d=90+Math.random()*90;h+=`<i style="left:50%;top:38%;--x:${Math.cos(a)*d|0}px;--y:${Math.sin(a)*d+40|0}px;--r:${Math.random()*360|0}deg;animation-delay:${Math.random()*80|0}ms"></i>`}
  c.innerHTML=h;setTimeout(()=>{c.innerHTML=''},1100)}
-function streak(){let n=0;const d=new Date();if(!S.log[dnum(d)])d.setDate(d.getDate()-1);while(S.log[dnum(d)]){n++;d.setDate(d.getDate()-1)}return n}
+function streak(){let n=0;const d=new Date();const on=()=>S.log[dnum(d)]||S.cl[dnum(d)];if(!on())d.setDate(d.getDate()-1);while(on()){n++;d.setDate(d.getDate()-1)}return n}
 function drawStreak(){const n=streak(),e=$('streak');e.hidden=!n;e.innerHTML=FLAME+'<span></span>';e.querySelector('span').textContent=n;e.title=n+' day'+(n===1?'':'s')+' in a row'}
 drawStreak();
 
 // ---------- Session ----------
-let mode='srs',Q=[],cur=null,answered=false,done=0,total=0,right=0,firsts=0,retry=new Set(),testScore=0;
+let mode='srs',Q=[],cur=null,answered=false,done=0,total=0,right=0,firsts=0,retry=new Set(),testScore=0,caseN=0;
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function build(extra){
  mode='srs';const t=today();if(S.day!==t){S.day=t;S.nt=0}
@@ -302,18 +350,49 @@ function build(extra){
  const q=reviews;fresh.forEach((x,i)=>q.splice(Math.min(q.length,i*3+1),0,x));
  Q=q;done=0;right=0;firsts=0;total=Q.length;retry=new Set();
 }
+const FORMS={d:['der','den','die','das'],e:['ein','einen','eine'],k:['kein','keinen','keine']};
+const COL={der:'der',den:'der',die:'die',das:'das',ein:'mix',einen:'der',eine:'die',kein:'mix',keinen:'der',keine:'die'};
+const PL={Schuhe:1,Tomaten:1,Kinder:1},EXTRA={Drucker:'der',Supermarkt:'der'};
+const art=n=>PL[n]?'pl':EXTRA[n]||BASE.find(x=>x.w===n).a;
+function form(k,g,c){const m=g==='der',f=g==='die'||g==='pl';
+ if(k==='d')return m?(c==='a'?'den':'der'):f?'die':'das';
+ return(k==='k'?'k':'')+(m&&c==='a'?'einen':f?'eine':'ein')}
+const cell=x=>(art(x.n)==='der'?'m':'o')+x.c;
+function buildCase(){
+ mode='case';retry=new Set();const recent=new Set(S.cr);
+ const pool=CASES.filter(x=>!recent.has(x.id)).map(x=>{const s=S.cs[cell(x)]||[1,2];
+  return{x,r:Math.pow(Math.random(),1/((art(x.n)==='der'?1.3:1)*(1+3*(1-s[0]/s[1]))))}}).sort((a,b)=>b.r-a.r).map(p=>p.x);
+ // Always a real mix, so the case has to be worked out each time.
+ const nom=pool.filter(x=>x.c==='n').slice(0,5),acc=pool.filter(x=>x.c==='a').slice(0,7);
+ Q=shuffle(nom.concat(acc)).map(x=>{const g=art(x.n),a=form(x.k,g,x.c),at=x.s.startsWith('_')?a[0].toUpperCase()+a.slice(1):a;
+  return{cs:x,g,a,at,w:'c'+x.id,e:x.e,f:'c'+String(x.id).padStart(3,'0'),full:x.s.replace('_',at)}});
+ S.cr=S.cr.concat(Q.map(q=>q.cs.id)).slice(-36);total=caseN=Q.length;done=0;testScore=0;
+}
+function explain(q,a){
+ const{n,c,v,k}=q.cs,m=q.g==='der',nomF=form(k,q.g,'n'),g=q.g==='pl'?n+' is plural':n+' is '+q.g;
+ const why=c==='a'?v+' + accusative. '+(m?g+', so '+nomF+' becomes '+q.a+'.':g+', so nothing changes: '+q.a+'.')
+  :v==='sein'?'sein + nominative. '+g+', so '+q.a+'.':n+' is the one doing it, so nominative: '+q.a+'.';
+ if(!a||a==='?'||a===q.a)return why;
+ const slip=m&&a===form(k,q.g,c==='a'?'n':'a')?(c==='a'?'Missing -n. ':'No -n here. '):'Check the gender. ';
+ return slip+why;
+}
+function drawBtns(){const L=mode==='case'?FORMS[cur.cs.k]:['der','die','das'];const b=$('btns');b.classList.toggle('four',L.length===4);
+ b.innerHTML=L.map(a=>`<button class="${COL[a]}" data-a="${a}">${a}</button>`).join('')}
+function fitWord(){const e=$('word');e.style.fontSize='';e.style.whiteSpace='';if(mode==='case')return;e.style.whiteSpace='nowrap';
+ let s=parseFloat(getComputedStyle(e).fontSize);const max=$('card').clientWidth-36;e.style.display='inline-block';
+ while(e.offsetWidth>max&&s>22){s-=2;e.style.fontSize=s+'px'}e.style.whiteSpace='';e.style.display=''}
 function buildTest(){mode='test';Q=shuffle(TEST).slice(0,15);done=0;right=0;total=Q.length;testScore=0;retry=new Set()}
 
 function show(){
  answered=false;
  if(!Q.length){finish();return}
- $('drill').hidden=false;$('fin').hidden=true;$('quit').hidden=mode!=='test';
+ $('drill').hidden=false;$('fin').hidden=true;$('quit').hidden=mode==='srs';$('quit').textContent=mode==='case'?'End':'End test';
  cur=Q[0];const c=S.c[cur.w];
- $('card').className='card';$('conf').innerHTML='';
- $('tag').textContent=mode==='test'?'Rule test, '+(done+1)+' of '+total:retry.has(cur.w)?'Once more':c?'Review, box '+c.b:cur.mine?'New, your word':'New word';
+ $('card').className='card'+(mode==='case'?' sent':'');$('conf').innerHTML='';$('speak').hidden=true;
+ $('tag').textContent=mode==='case'?(retry.has(cur.w)?'Once more':{d:'the',e:'a',k:'no / not a'}[cur.cs.k]):mode==='test'?'Rule test, '+(done+1)+' of '+total:retry.has(cur.w)?'Once more':c?'Review, box '+c.b:cur.mine?'New, your word':cur.l?'New, lesson '+cur.l:'New word';
  $('verdict').hidden=true;$('was').hidden=true;$('art').textContent=' ';
- $('word').textContent=cur.w;$('en').textContent=cur.e||'';$('hint').textContent='';$('tapnext').hidden=true;
- document.querySelectorAll('#btns button').forEach(b=>{b.disabled=false;b.classList.remove('picked')});
+ if(mode==='case'){$('word').textContent='';const[p,q]=cur.cs.s.split('_');const g=document.createElement('span');g.className='gap';g.textContent='\u00a0';$('word').append(p,g,q)}else $('word').textContent=cur.w;fitWord();$('en').textContent=cur.e||'';$('hint').textContent='';$('tapnext').hidden=true;
+ drawBtns();
  $('unsure').disabled=false;
  $('left').textContent=mode==='test'?'Score '+testScore:Q.length+' to go';
  drawProg();
@@ -326,21 +405,30 @@ function answer(a){
  const unsure=a==='?',ok=a===cur.a,t=today();
  Q.shift();
  if(mode==='test'){if(ok)testScore++;done++}
- else{
-  let c=S.c[cur.w];if(!c){c=S.c[cur.w]={b:0,d:t};S.nt++}
-  const first=!retry.has(cur.w);if(first){logFirst(ok);drawStreak()}
-  if(ok&&first){c.b=Math.min(6,c.b+1);c.d=addDays(IV[c.b]);right++;done++}
-  else if(ok){c.b=1;c.d=addDays(1);done++}
-  else{c.b=1;c.d=t;retry.add(cur.w);Q.splice(Math.min(Q.length,3),0,cur);total++}
+ else if(mode==='case'){
+  if(!retry.has(cur.w)){const k=cell(cur.cs),s=S.cs[k]||[0,0];if(s[1]>=20){s[0]*=.75;s[1]*=.75}s[1]++;if(ok){s[0]++;testScore++}S.cs[k]=s;
+   const d=S.cl[t]||[0,0];d[1]++;if(ok)d[0]++;S.cl[t]=d;const ks=Object.keys(S.cl).sort();while(ks.length>60)delete S.cl[ks.shift()];drawStreak()}
+  if(!ok){retry.add(cur.w);Q.splice(Math.min(Q.length,3),0,cur);total++}
   save();
  }
- const card=$('card');card.className='card shown '+cur.a+(ok||unsure?'':' no');
+ else{
+  let c=S.c[cur.w];if(!c){c=S.c[cur.w]={b:0,d:t};S.nt++}
+  const first=c.m!==t,due=c.d<=t;if(first){logFirst(ok);drawStreak()}
+  // Extra practice on a word that is not due yet never moves it up.
+  if(ok&&first&&!due){done++}
+  else if(ok&&first){c.b=Math.min(6,c.b+1);c.d=addDays(IV[c.b]);right++;done++}
+  else if(ok){c.b=1;c.d=addDays(1);done++}
+  else{c.b=1;c.d=t;c.m=t;retry.add(cur.w);Q.splice(Math.min(Q.length,3),0,cur);total++}
+  save();
+ }
+ const card=$('card');card.className='card '+(mode==='case'?'sent '+(cur.g==='pl'?'die':cur.g):'shown '+cur.a)+(ok||unsure?'':' no');$('speak').hidden=false;
  const v=$('verdict');v.hidden=false;v.className='verdict '+(ok?'ok':unsure?'unsure':'no');
  $('mk').innerHTML=ok?CHECK:unsure?'?':CROSS;if(ok)confetti();$('vt').textContent=ok?'Richtig':unsure?'Here it is':'Falsch';
- if(!ok&&!unsure){$('was').hidden=false;$('was').innerHTML='You said <s></s>';$('was').querySelector('s').textContent=a+' '+cur.w;
+ if(!ok&&!unsure){$('was').hidden=false;$('was').innerHTML='You said <s></s>';$('was').querySelector('s').textContent=mode==='case'?a:a+' '+cur.w;
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches){void card.offsetWidth;card.classList.add('shake')}
   if(navigator.vibrate)try{navigator.vibrate(120)}catch(e){}}
- $('art').textContent=cur.a;$('hint').textContent=cur.h||'';$('tapnext').hidden=false;
+ if(mode==='case'){const g=$('word').querySelector('.gap');g.className='fill';g.textContent=cur.at}else $('art').textContent=cur.a;
+ $('hint').textContent=mode==='case'?explain(cur,a):cur.h||'';$('tapnext').hidden=false;
  document.querySelectorAll('#btns button').forEach(b=>{b.disabled=b.dataset.a!==cur.a&&b.dataset.a!==a;b.classList.toggle('picked',!ok&&!unsure&&b.dataset.a===a)});
  $('unsure').disabled=true;
  $('left').textContent=mode==='test'?'Score '+testScore:Q.length+' to go';
@@ -349,6 +437,7 @@ function answer(a){
 }
 function finish(){
  $('drill').hidden=true;$('fin').hidden=false;
+ if(mode==='case'){$('finStreak').hidden=true;$('finH').textContent=testScore+' of '+caseN+' first time';$('finTxt').textContent=caseLine()||'Finish a round to see your scores.';$('finNote').hidden=false;$('finNote').textContent='Now say one out loud about something in front of you: Ich habe einen ...';$('more').textContent='12 more sentences';return}
  if(mode==='test'){
   if(testScore>(S.best||0)){S.best=testScore;save()}
   $('finH').textContent=testScore+' out of '+total;
@@ -362,18 +451,21 @@ function finish(){
  $('finTxt').textContent=(firstsToday()?`${firstsToday()} right first time today. `:'Nothing due right now. ')+(dueNow?`${dueNow} more review${dueNow===1?'':'s'} waiting.`:`${next} word${next===1?'':'s'} due tomorrow.`);
  $('more').textContent=dueNow?'Another round':W.some(x=>!S.c[x.w])?'Learn 10 more new words':'Drill 10 random words';
 }
+function caseLine(){const p=(k,n)=>{const s=S.cs[k];return s&&s[1]>=3?n+' '+Math.round(s[0]/s[1]*100)+'%':''};return[p('ma','Masculine accusative'),p('mn','masculine nominative'),p('oa','other accusative'),p('on','other nominative')].filter(Boolean).join(', ')}
 function firstsToday(){const d=S.log[today()];return d?d[0]+' of '+d[1]:0}
 function next(){if(answered)show()}
 
-document.querySelectorAll('#btns button').forEach(b=>b.addEventListener('click',()=>answered?next():answer(b.dataset.a)));
+$('btns').addEventListener('click',e=>{const b=e.target.closest('button');if(b)answered?next():answer(b.dataset.a)});
 $('unsure').addEventListener('click',()=>answer('?'));
 $('card').addEventListener('click',next);
-$('speak').addEventListener('click',()=>{if(cur)play(answered?cur:null)||(!answered&&toast('Answer first, then hear it'))});
-$('more').addEventListener('click',()=>{if(mode==='test'){build();show();return}build(true);show()});
-$('quit').addEventListener('click',()=>{build();show()});
+$('speak').addEventListener('click',e=>{e.stopPropagation();if(answered)play(cur)});
+$('more').addEventListener('click',()=>{if(mode==='case'){buildCase();show();return}if(mode==='test'){build();show();return}build(true);show()});
+$('quit').addEventListener('click',()=>{const was=mode;build();if(was==='case')go('cases');else show()});
+$('startCase').addEventListener('click',()=>{buildCase();go('cases',true)});
 document.addEventListener('keydown',e=>{if($('drill').hidden||e.target.tagName==='INPUT')return;
- if(['1','2','3'].includes(e.key)){answered?next():answer(['der','die','das'][e.key-1])}
- else if(e.key==='4'&&!answered)answer('?');
+ const bs=[...document.querySelectorAll('#btns button')];
+ if(bs[e.key-1]){answered?next():answer(bs[e.key-1].dataset.a)}
+ else if(e.key==='0'&&!answered)answer('?');
  else if(e.key==='Enter'||e.key===' '){if(answered){e.preventDefault();next()}}});
 
 // ---------- Rule test ----------
@@ -382,24 +474,27 @@ $('startTest').addEventListener('click',()=>{buildTest();go('drill',true)});
 // ---------- My words ----------
 let pickA=null,userPicked=false;
 function setPick(a){pickA=a;document.querySelectorAll('#fPick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===a?'true':'false'))}
-$('fNoun').addEventListener('input',()=>{const s=suggest($('fNoun').value);
- $('fSuggest').textContent=s?'Rule says '+s.a+': '+s.h:$('fNoun').value.trim().length>1?'No rule fits. Pick the article yourself.':'';
- if(!userPicked)setPick(s?s.a:null)});
+$('fNoun').addEventListener('input',()=>{const m=$('fNoun').value.match(/^(der|die|das)\s+(?=\S)/i);if(m){$('fNoun').value=$('fNoun').value.slice(m[0].length);userPicked=true;setPick(m[1].toLowerCase())}
+ const s=suggest($('fNoun').value);
+ $('fSuggest').textContent=s?(s.sure?s.a+'. '+s.h:'Probably '+s.a+' ('+s.h+'). Check it, then pick.'):$('fNoun').value.trim().length>1?'No safe rule for this one. Look it up.':'';
+ $('fCheck').href='https://www.dwds.de/wb/'+encodeURIComponent($('fNoun').value.trim().replace(/^(der|die|das)\s+/i,''));
+ if(!userPicked)setPick(s&&s.sure?s.a:null)});
 document.querySelectorAll('#fPick button').forEach(b=>b.addEventListener('click',()=>{userPicked=true;setPick(b.dataset.a)}));
 $('addForm').addEventListener('submit',e=>{e.preventDefault();
  let w=$('fNoun').value.trim().replace(/\s+/g,' ');if(!w)return;w=w[0].toUpperCase()+w.slice(1);
  if(!pickA){$('fMsg').textContent='Pick der, die or das first.';return}
  if(all().some(x=>x.w.toLowerCase()===w.toLowerCase())){$('fMsg').textContent=w+' is already in your deck.';return}
- const s=suggest(w);const h=s&&s.a===pickA?s.h:s?'Exception: the rule says '+s.a+', but it is '+pickA:'Your word';
+ const s=suggest(w);const h=s&&s.a===pickA?s.h:s?'Exception: looks like '+s.a+', but it is '+pickA:'Your word';
  S.my.unshift({w,a:pickA,e:$('fEn').value.trim(),h});save();
  $('fMsg').textContent='Added '+pickA+' '+w+'. It will come up as a new word.';
  $('fNoun').value='';$('fEn').value='';$('fSuggest').textContent='';userPicked=false;setPick(null);drawMine();$('fNoun').focus();
 });
 function drawMine(){
  $('mineH').textContent=S.my.length?'Your words ('+S.my.length+')':'Your words';
- $('mineList').innerHTML=S.my.length?S.my.map((x,i)=>`<li><span><b class="${esc(x.a)}">${esc(x.a)}</b> ${esc(x.w)}${x.e?' <span class="note">'+esc(x.e)+'</span>':''}</span><button class="ghost" data-i="${i}" aria-label="Remove ${esc(x.w)}">Remove</button></li>`).join(''):'<li><span class="note">None yet. Add the first word you met today.</span></li>';
+ $('mineList').innerHTML=S.my.length?S.my.map((x,i)=>{const s=suggest(x.w),bad=s&&s.sure&&s.a!==x.a;return `<li><span><b class="${esc(x.a)}">${esc(x.a)}</b> ${esc(x.w)}${x.e?' <span class="note">'+esc(x.e)+'</span>':''}${bad?'<br><button class="ghost" style="margin-top:6px" data-fix="'+i+'">Should be '+s.a+'? Change it</button>':''}</span><button class="ghost" data-i="${i}" aria-label="Remove ${esc(x.w)}">Remove</button></li>`}).join(''):'<li><span class="note">None yet. Add the first word you met today.</span></li>';
 }
-$('mineList').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const x=S.my[+b.dataset.i];if(!x)return;S.my.splice(+b.dataset.i,1);delete S.c[x.w];save();drawMine();toast('Removed '+x.w)});
+$('mineList').addEventListener('click',e=>{const f=e.target.closest('button[data-fix]');if(f){const x=S.my[+f.dataset.fix],s=x&&suggest(x.w);if(s){x.a=s.a;x.h=s.h;delete S.c[x.w];save();drawMine();toast('Changed to '+x.a+' '+x.w)}return}
+ const b=e.target.closest('button[data-i]');if(!b)return;const x=S.my[+b.dataset.i];if(!x)return;S.my.splice(+b.dataset.i,1);delete S.c[x.w];save();drawMine();toast('Removed '+x.w)});
 
 // ---------- Progress ----------
 function stats(){
@@ -420,21 +515,26 @@ $('cap').addEventListener('change',e=>{S.cap=+e.target.value;save()});
 $('newPer').addEventListener('change',e=>{S.newPer=+e.target.value;save()});
 $('reset').addEventListener('click',()=>{$('confirm').hidden=false});
 $('no').addEventListener('click',()=>{$('confirm').hidden=true});
-$('yes').addEventListener('click',()=>{S=Object.assign(fresh(),{newPer:S.newPer,cap:S.cap,sound:S.sound,my:S.my,best:S.best});save();$('confirm').hidden=true;build();stats();toast('Progress wiped')});
+$('yes').addEventListener('click',()=>{S=Object.assign(fresh(),{newPer:S.newPer,cap:S.cap,sound:S.sound,my:S.my,best:S.best,cs:S.cs,cl:S.cl});save();$('confirm').hidden=true;build();stats();toast('Progress wiped')});
 
 // ---------- Views ----------
 let view='drill';
 function go(v,keepQueue){
  view=v;document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-current',x.dataset.v===v?'true':'false'));
- ['rules','mine','stats'].forEach(id=>$(id).hidden=id!==v);
- if(v==='drill'){if(!keepQueue&&mode==='srs'&&!Q.length&&!answered)build();show()}else{$('drill').hidden=true;$('fin').hidden=true}
- if(v==='stats')stats();if(v==='mine')drawMine();
+ ['rules','mine','stats','cases'].forEach(id=>$(id).hidden=id!==v||(v==='cases'&&!!keepQueue));
+ if(v==='cases'&&keepQueue)show();
+ else if(v==='drill'){if(mode==='case')build();if(!keepQueue&&mode==='srs'&&!Q.length&&!answered)build();show()}else{$('drill').hidden=true;$('fin').hidden=true}
+ if(v==='stats')stats();if(v==='mine')drawMine();if(v==='cases')$('caseStat').textContent=caseLine();
  if(v==='rules')$('bestTest').textContent=S.best?'Your best: '+S.best+' out of 15':'';
  window.scrollTo(0,0);
 }
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.v)));
 
 build();show();
+// Left open overnight: start the new day instead of showing yesterday.
+function wake(){if(document.visibilityState!=='visible'||S.day===today())return;drawStreak();
+ if(mode==='srs'){build();if(view==='drill')show()}if(view==='stats')stats()}
+['visibilitychange','pageshow','focus'].forEach(n=>(n==='visibilitychange'?document:window).addEventListener(n,wake));
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>

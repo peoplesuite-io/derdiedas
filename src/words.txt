@@ -52,7 +52,7 @@ Zimmer|das|room|Learn by heart
 Fenster|das|window|Learn by heart
 Tür|die|door|Learn by heart
 Küche|die|kitchen|Ending -e: usually die
-Wohnung|die|flat, apartment|-ung: always die
+Wohnung|die|flat, apartment|-ung: almost always die
 Kühlschrank|der|fridge|Compound: last part decides (der Schrank)
 Lampe|die|lamp|Ending -e: usually die
 Tasse|die|cup|Ending -e: usually die
@@ -111,7 +111,7 @@ Restaurant|das|restaurant|Learn by heart
 Museum|das|museum|-um: das
 Zentrum|das|centre|-um: das
 Bank|die|bank|Learn by heart
-Polizei|die|police|-ei: always die
+Polizei|die|police|-ei: usually die
 Markt|der|market|Learn by heart
 Laden|der|shop|Learn by heart
 Montag|der|Monday|Days of the week: der
@@ -143,19 +143,19 @@ Hund|der|dog|Learn by heart
 Katze|die|cat|Ending -e: usually die
 Tier|das|animal|Learn by heart
 Musik|die|music|-ik: die
-Zeitung|die|newspaper|-ung: always die
-Rechnung|die|bill, invoice|-ung: always die
-Meinung|die|opinion|-ung: always die
-Erfahrung|die|experience|-ung: always die
-Entscheidung|die|decision|-ung: always die
+Zeitung|die|newspaper|-ung: almost always die
+Rechnung|die|bill, invoice|-ung: almost always die
+Meinung|die|opinion|-ung: almost always die
+Erfahrung|die|experience|-ung: almost always die
+Entscheidung|die|decision|-ung: almost always die
 Freiheit|die|freedom|-heit: always die
 Gesundheit|die|health|-heit: always die
 Möglichkeit|die|possibility|-keit: always die
 Gesellschaft|die|society, company|-schaft: always die
 Freundschaft|die|friendship|-schaft: always die
 Mannschaft|die|team|-schaft: always die
-Information|die|information|-ion: always die
-Situation|die|situation|-ion: always die
+Information|die|information|-ion: almost always die
+Situation|die|situation|-ion: almost always die
 Firma|die|company, firm|Learn by heart
 Lehrer|der|teacher (male)|Male people: der
 Arzt|der|doctor (male)|Male people: der
@@ -193,7 +193,7 @@ Liebe|die|love|Ending -e: usually die
 Farbe|die|colour|Ending -e: usually die
 Kultur|die|culture|-ur: usually die
 Natur|die|nature|-ur: usually die
-Person|die|person|-on: usually die
+Person|die|person|Learn by heart: die, even for a man
 Miete|die|rent|Ending -e: usually die
 Pause|die|break|Ending -e: usually die
 Licht|das|light|Learn by heart
